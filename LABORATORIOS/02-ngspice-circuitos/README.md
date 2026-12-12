@@ -1,8 +1,8 @@
-# Laboratorio 02 — Análisis transitorio de un circuito RLC con ngspice
+# Laboratorio 02 — Análisis transitorio RLC con ngspice
 
 - Área relacionada: circuitos eléctricos, transitorios y métodos de análisis.
 - Nivel: inicial/intermedio.
-- Estado: **PENDIENTE DE REPRODUCCIÓN**.
+- Estado: **PENDIENTE DE REPRODUCCIÓN EN EQUIPOS PERSONALES**.
 - Costo: cero; ngspice es software libre.
 - Hardware: no requiere componentes físicos.
 
@@ -10,72 +10,68 @@
 
 1. Simular la respuesta transitoria de un circuito RLC serie.
 2. Identificar frecuencia natural y amortiguamiento.
-3. Comparar la respuesta temporal con el comportamiento teórico.
-4. Guardar datos y reproducir la simulación.
+3. Comparar las mediciones con el comportamiento teórico.
+4. Ejecutar una verificación automática del resultado.
 
-## Modelo
+## Modelo y parámetros
 
 Circuito serie con fuente escalón ideal de 1 V, resistencia (R=10\,\Omega), inductancia (L=10\,mH) y capacitancia (C=100\,\mu F). La salida se mide sobre el capacitor.
 
-Valores de referencia:
+- Frecuencia natural: (\omega_0=1/\sqrt{LC}=1000\,rad/s).
+- Amortiguamiento: (\alpha=R/(2L)=500\,s^{-1}).
+- Razón de amortiguamiento: (\zeta=0.5), régimen subamortiguado.
+- Frecuencia amortiguada: (\omega_d\approx866.03\,rad/s).
 
-- Frecuencia natural no amortiguada: (\omega_0=1/\sqrt{LC}=1000\,rad/s).
-- Frecuencia natural: (f_0\approx159.15\,Hz).
-- Factor de amortiguamiento serie: (\alpha=R/(2L)=500\,s^{-1}).
-- Como (\alpha<\omega_0), la respuesta es subamortiguada.
-- Frecuencia amortiguada: (\omega_d=\sqrt{\omega_0^2-\alpha^2}\approx866.03\,rad/s).
+## Archivos incluidos
+
+| Archivo | Función |
+|---|---|
+| `rlc-transitorio.cir` | Netlist ejecutable de ngspice |
+| `verify_simulation.py` | Ejecuta la simulación y valida las mediciones |
+| `RESULTADOS-DE-REFERENCIA.md` | Cálculos teóricos y límites de aceptación |
 
 ## Instalación
 
-Descargar ngspice desde su sitio o repositorio oficial:
+Obtener ngspice desde sus canales oficiales:
 
 - <https://ngspice.sourceforge.io/>
 - <https://github.com/ngspice/ngspice>
 
-Usar paquetes de distribución o binarios oficiales disponibles para el sistema operativo. Registrar versión con `ngspice --version`. No descargar ejecutables de sitios no oficiales.
-
-## Archivo de simulación
-
-Crear `rlc-transitorio.cir`:
-
-```text
-* Respuesta transitoria RLC serie - salida sobre C
-V1 in 0 PULSE(0 1 0 1u 1u 10m 20m)
-R1 in n1 10
-L1 n1 out 10m
-C1 out 0 100u
-.tran 10u 20m
-.control
-set noaskquit
-run
-wrdata rlc-transitorio.csv time v(out)
-plot v(out)
-.endc
-.end
-```
-
-Ejecutar en el directorio del archivo:
+En Ubuntu/Debian puede instalarse desde los repositorios de la distribución:
 
 ```bash
-ngspice -b rlc-transitorio.cir
+sudo apt-get update
+sudo apt-get install -y ngspice
 ```
 
-Para inspección interactiva:
+En Windows, usar una distribución enlazada desde el sitio oficial y comprobar la versión:
+
+```bash
+ngspice --version
+```
+
+## Ejecución
+
+Desde este directorio:
+
+```bash
+python verify_simulation.py
+```
+
+El script ejecuta el netlist en modo batch, guarda `ngspice-run.log`, extrae las mediciones y verifica los límites definidos. También puede abrirse la simulación de forma interactiva:
 
 ```bash
 ngspice rlc-transitorio.cir
 ```
 
-Si la versión instalada no acepta `wrdata` con ese formato o el nombre de salida, consultar la ayuda de esa versión y registrar el ajuste realizado. La exportación puede variar entre versiones.
-
 ## Resultados esperados
 
-- La tensión del capacitor parte de cero y evoluciona hacia el valor final de 1 V.
+- La tensión del capacitor parte de cero y tiende a 1 V.
 - Se observa sobreimpulso y oscilación amortiguada.
-- La envolvente de la oscilación decrece con el tiempo.
-- La respuesta se estabiliza alrededor de 1 V.
+- La tensión medida a 19 ms debe estar entre 0.98 V y 1.02 V.
+- El pico medido entre 0 y 10 ms debe estar entre 1.05 V y 1.30 V.
 
-No se fija un valor de pico exacto como criterio de aceptación sin contrastar la configuración de la fuente y el paso temporal usados.
+Los límites son criterios de consistencia para este modelo ideal, no especificaciones de diseño físico.
 
 ## Análisis
 
@@ -87,15 +83,19 @@ No se fija un valor de pico exacto como criterio de aceptación sin contrastar l
 
 ## Entregables
 
-- Archivo `.cir`.
-- Archivo de datos exportado, si la versión lo permite.
-- Captura de la curva o log de ejecución.
+- Netlist `.cir`.
+- Log `ngspice-run.log`.
 - Versión de ngspice y sistema operativo.
-- Comparación con (\omega_0), (\alpha) y (\omega_d).
+- Comparación con los valores teóricos.
+- Respuestas a las preguntas de análisis.
+
+## Criterio de aprobación
+
+La simulación debe finalizar sin errores y las mediciones deben estar dentro de los límites automatizados. El CI ejecuta la prueba en Ubuntu; esto no acredita todavía la instalación y ejecución en Windows ni en el equipo del estudiante. Mantener pendiente la reproducción local hasta adjuntar evidencia.
 
 ## Seguridad y límites
 
-La práctica es enteramente simulada. No conectar fuentes ni componentes reales basándose únicamente en este modelo. Para una implementación física se requiere diseño, revisión de límites eléctricos y supervisión.
+La práctica es enteramente simulada. No conectar fuentes ni componentes reales basándose únicamente en este modelo. Una implementación física requiere diseño, revisión de límites eléctricos y supervisión.
 
 ## Fuentes
 
