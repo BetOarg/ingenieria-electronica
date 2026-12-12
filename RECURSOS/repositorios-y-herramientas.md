@@ -1,6 +1,6 @@
 # Repositorios y herramientas
 
-Catálogo inicial de software, documentación y proyectos de código abierto que pueden apoyar el estudio. La asociación con materias es una **propuesta pedagógica independiente**, no una recomendación oficial de la FIE.
+Catálogo inicial de software, documentación y proyectos que pueden apoyar el estudio. La incorporación está sujeta a la [política de herramientas gratuitas y de acceso público](../POLITICA-DE-HERRAMIENTAS.md). La asociación con materias es una **propuesta pedagógica independiente**, no una recomendación oficial de la FIE.
 
 ## Matemática y computación científica
 
@@ -16,8 +16,8 @@ Catálogo inicial de software, documentación y proyectos de código abierto que
 |---|---|---|
 | [ngspice](https://github.com/ngspice/ngspice) | Simulación SPICE de circuitos analógicos y mixtos | Espejo GitHub de un proyecto cuyo desarrollo oficial se aloja en SourceForge; revisar licencia y versión en la fuente oficial |
 | [KiCad](https://www.kicad.org/) | Esquemáticos, diseño PCB y documentación de fabricación | Software libre; usar sitio y documentación oficial |
-| [LTspice](https://www.analog.com/ltspice) | Simulación de circuitos analógicos | Software gratuito propietario de Analog Devices |
-| [Falstad Circuit Simulator](https://www.falstad.com/circuit/) | Exploración interactiva de circuitos | Herramienta web |
+| [LTspice](https://www.analog.com/ltspice) | Simulación de circuitos analógicos | Gratuito y propietario; verificar términos de licencia y disponibilidad pública. No es software libre. |
+| [Falstad Circuit Simulator](https://www.falstad.com/circuit/) | Exploración interactiva de circuitos | Acceso web gratuito; revisar disponibilidad y condiciones del sitio. |
 | [atopile](https://github.com/atopile/atopile) | Diseño de hardware y PCB mediante código | MIT |
 | [tscircuit](https://github.com/tscircuit/tscircuit) | Diseño de circuitos/PCB con TypeScript | MIT |
 
@@ -45,14 +45,14 @@ Catálogo inicial de software, documentación y proyectos de código abierto que
 | [GNU Radio](https://github.com/gnuradio/gnuradio) | Procesamiento digital de señales y experimentación SDR | GPL-3.0 |
 | [scikit-rf](https://github.com/scikit-rf/scikit-rf) | Análisis de redes RF y microondas en Python | BSD-3-Clause |
 | [openEMS](https://github.com/thliebig/openEMS) | Simulación electromagnética 3D | GPL-3.0 |
-| [pyadi-iio](https://github.com/analogdevicesinc/pyadi-iio) | Interfaz Python con hardware compatible de Analog Devices | Consultar licencia y dispositivos soportados |
+| [pyadi-iio](https://github.com/analogdevicesinc/pyadi-iio) | Interfaz Python con hardware compatible de Analog Devices | Biblioteca pública; verificar licencia vigente. El hardware compatible puede tener costo y no es requisito para prácticas simuladas. |
 
 ## Recursos generales
 
 - [awesome-electronics](https://github.com/kitspace/awesome-electronics): colección curada de recursos de electrónica (CC0-1.0).
 - [Awesome Embedded](https://github.com/nhivp/Awesome-Embedded): recopilación de recursos de sistemas embebidos (Unlicense).
 - [Embedded Engineering Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap): ruta de aprendizaje para ingeniería embebida (CC BY-SA 4.0).
-- [Wokwi](https://wokwi.com/): simulador web de electrónica y microcontroladores.
+- [Wokwi](https://wokwi.com/): simulador web de electrónica y microcontroladores. Usar únicamente funciones disponibles sin pago; verificar límites, registro y funciones premium antes de asignarlo a una práctica.
 
 ## Mapeo pedagógico sugerido
 
@@ -69,13 +69,16 @@ Catálogo inicial de software, documentación y proyectos de código abierto que
 
 ## Criterios para mantener el catálogo
 
-Antes de recomendar una herramienta en una guía específica, comprobar:
+Antes de recomendar una herramienta en una guía específica, aplicar la [política de herramientas gratuitas y de acceso público](../POLITICA-DE-HERRAMIENTAS.md) y comprobar:
 
 - Actividad reciente y estado de mantenimiento.
 - Licencia del código, documentación, modelos y recursos descargables.
 - Compatibilidad con Windows, Linux y hardware disponible.
 - Requisitos de instalación y alternativas de bajo costo.
 - Documentación oficial, ejemplos reproducibles y limitaciones conocidas.
+- Que no se requiera pago, suscripción, prueba temporal ni créditos pagos para la función recomendada.
+- Que el acceso sea público y que se informen las cuentas, cuotas y funciones premium.
+- Que exista una alternativa gratuita cuando un servicio limite la función necesaria.
 - Que el uso propuesto sea seguro, legal y adecuado al nivel de la materia.
 
 **Nota:** la licencia puede variar entre repositorios, componentes, dependencias y versiones. Verificar el archivo LICENSE del proyecto antes de redistribuir o incorporar código.
