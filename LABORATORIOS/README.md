@@ -11,7 +11,7 @@ Todas las herramientas de la ruta recomendada deben ser gratuitas y de acceso p�
 ## Recorrido
 
 1. [Matemática y programación científica con Python](01-python-matematica/README.md) — incluye scripts, dependencias y pruebas automáticas.
-2. [Análisis de circuitos RLC con ngspice](02-ngspice-circuitos/README.md)
+2. [Análisis de circuitos RLC con ngspice](02-ngspice-circuitos/README.md) — incluye netlist y verificador automatizado.
 3. [Lógica combinacional y verificación digital](03-logisim-verilator-digital/README.md)
 4. [Procesamiento de señales sintéticas con GNU Radio](04-gnuradio-senales/README.md)
 
