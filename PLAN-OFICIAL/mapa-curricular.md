@@ -1,11 +1,11 @@
 # Mapa curricular — Ingeniería Electrónica FIE
 
-**Referencia:** Plan de Estudios de Ingeniería Electrónica, RM 448/15, publicado en el sitio oficial de la FIE.
+**Referencia primaria:** Plan de Estudios de Ingeniería Electrónica, RM 448/15, publicado por la FIE.
 
-- [Descargar plan oficial (PDF)](https://www.fie.undef.edu.ar/wp-content/uploads/2025/10/Plan-de-estudio-Electronica.pdf)
-- [Página de la carrera](https://www.fie.undef.edu.ar/ingenieria-electronica/)
+- [Plan oficial (PDF, octubre 2025)](https://www.fie.undef.edu.ar/wp-content/uploads/2025/10/Plan-de-estudio-Electronica.pdf)
+- [Página institucional de la carrera](https://www.fie.undef.edu.ar/ingenieria-electronica/)
 
-Este documento organiza la transcripción de materias por año y distingue las asignaturas de orientación. La denominación y la ubicación deben cotejarse con el PDF institucional vigente ante cualquier actualización.
+La página institucional informa una duración de cinco años, con ciclo básico de dos años y especialización de tres. Esta transcripción organiza las asignaturas del documento y no sustituye programas analíticos.
 
 ## Primer año
 
@@ -59,6 +59,8 @@ Este documento organiza la transcripción de materias por año y distingue las a
 - Mediciones Electrónicas
 - Electrónica III
 - Radiación y Propagación Electromagnética
+- **Optativa Control y Guiado:** Control Avanzado I
+- **Optativa Guerra Electrónica:** Mediciones en Radio Frecuencia
 
 ## Quinto año
 
@@ -70,22 +72,16 @@ Este documento organiza la transcripción de materias por año y distingue las a
 - Proyecto de Promoción y Síntesis
 - Práctica Profesional Supervisada
 
-## Orientación Control y Guiado
+### Optativas — Control y Guiado
 
-El plan institucional identifica las siguientes materias optativas de esta orientación:
-
-- Control Avanzado I
 - Control Avanzado II
 - Control Numérico y Robótica
 - Tecnología de Artillería
 - Electrónica Industrial
 - Navegación y Guiado
 
-## Orientación Guerra Electrónica
+### Optativas — Guerra Electrónica
 
-El plan institucional identifica las siguientes materias optativas de esta orientación:
-
-- Mediciones en Radio Frecuencia
 - Antenas
 - TV y Distribución de Señales
 - Sistemas de Comunicaciones Inalámbricos
@@ -93,17 +89,16 @@ El plan institucional identifica las siguientes materias optativas de esta orien
 - Radar
 - Tecnología de Sensores
 
-> La organización de las optativas por año puede depender de la oferta académica y de la versión del plan. No se asigna aquí un año individual a cada optativa si el documento consultado no lo establece inequívocamente.
-
 ## Criterios de interpretación
 
-1. Esta lista reproduce la estructura curricular publicada por la FIE; no es un programa analítico.
-2. Los contenidos detallados, bibliografía obligatoria, correlatividades, carga horaria y modalidad de evaluación deben verificarse con documentación oficial de la carrera y las cátedras.
-3. Las herramientas que se sugieren en este repositorio son complementarias. No se afirma que sean utilizadas, exigidas o recomendadas oficialmente por la FIE.
-4. Las guías desarrolladas por colaboradores deben identificarse como material independiente y llevar fecha, autoría y fuentes.
-5. Ante diferencias entre esta transcripción y el documento oficial vigente, prevalece la fuente institucional. Abrir una incidencia para corregir el mapa.
+1. La ubicación de Control Avanzado I y Mediciones en Radio Frecuencia en cuarto año, y las demás optativas en quinto, sigue la disposición del PDF institucional consultado.
+2. La oferta efectiva de optativas puede depender de la planificación académica. Confirmar con la FIE antes de tomar decisiones de cursada.
+3. Los objetivos, unidades, correlatividades, carga horaria, bibliografía y evaluaciones no se completan por inferencia. Deben contrastarse con programas analíticos vigentes.
+4. Las herramientas y proyectos sugeridos en este repositorio son complementarios; no se afirma que la FIE los utilice o exija.
+5. Ante una diferencia, prevalece la fuente institucional vigente. Registrar fecha, página y evidencia de la corrección.
 
 ## Fuentes
 
-- Facultad de Ingeniería del Ejército, [Plan de Estudios Ingeniería Electrónica — RM 448/15 (PDF)](https://www.fie.undef.edu.ar/wp-content/uploads/2025/10/Plan-de-estudio-Electronica.pdf).
-- FIE / UNDEF, [Ingeniería Electrónica](https://www.fie.undef.edu.ar/ingenieria-electronica/).
+- FIE, [Plan de Estudios Ingeniería Electrónica — RM 448/15 (PDF)](https://www.fie.undef.edu.ar/wp-content/uploads/2025/10/Plan-de-estudio-Electronica.pdf).
+- FIE, [Ingeniería Electrónica](https://www.fie.undef.edu.ar/ingenieria-electronica/).
+- FIE, [Campus Virtual](https://campus.fie.undef.edu.ar/). El acceso a algunos contenidos puede requerir autenticación; no republicar material restringido.
