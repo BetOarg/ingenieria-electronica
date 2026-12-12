@@ -17,9 +17,9 @@
 
 GNU Radio y GNU Radio Companion:
 
-- Sitio: https://www.gnuradio.org/
-- Código fuente: https://github.com/gnuradio/gnuradio
-- Documentación: https://wiki.gnuradio.org/
+- Sitio: <https://www.gnuradio.org/>
+- Código fuente: <https://github.com/gnuradio/gnuradio>
+- Documentación: <https://wiki.gnuradio.org/>
 
 Instalar mediante el método oficial recomendado para el sistema operativo. Registrar versión de GNU Radio, Python y dependencias. No se requiere cuenta ni API.
 
@@ -85,6 +85,6 @@ Esta práctica usa exclusivamente señales generadas por software dentro del equ
 
 ## Fuentes
 
-- https://www.gnuradio.org/
-- https://wiki.gnuradio.org/
-- https://github.com/gnuradio/gnuradio
+- <https://www.gnuradio.org/>
+- <https://wiki.gnuradio.org/>
+- <https://github.com/gnuradio/gnuradio>
