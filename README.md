@@ -1,70 +1,72 @@
 # Ingeniería Electrónica — FIE / UNDEF
 
-Repositorio público de formación complementaria para estudiantes de Ingeniería Electrónica de la Facultad de Ingeniería del Ejército (FIE), Universidad de la Defensa Nacional (UNDEF), Argentina.
+Repositorio público e independiente de formación complementaria para Ingeniería Electrónica de la Facultad de Ingeniería del Ejército (FIE), Universidad de la Defensa Nacional (UNDEF), Argentina.
 
-El proyecto organiza recursos técnicos, software, repositorios, prácticas y propuestas de proyectos vinculados con el **Plan de Estudios RM 448/15**, cubriendo los cinco años y las dos orientaciones: **Control y Guiado** y **Guerra Electrónica**.
+Organiza recursos, herramientas, prácticas y proyectos vinculados al Plan de Estudios RM 448/15, cubriendo los cinco años y las orientaciones **Control y Guiado** y **Guerra Electrónica**.
 
-> **Importante:** este repositorio es independiente y no oficial. No representa a la FIE, no reemplaza el material de las cátedras ni modifica el plan de estudios. Las relaciones entre materias y herramientas son propuestas pedagógicas, no indicaciones oficiales de uso académico.
+> No es un repositorio oficial de la FIE. No reemplaza clases, programas analíticos ni bibliografía de cátedra. Los vínculos entre materias y herramientas son propuestas pedagógicas independientes.
 
-## Objetivos
+## Fuentes institucionales
 
-- Conectar las materias del plan con herramientas y recursos técnicos accesibles.
-- Priorizar software libre, documentación abierta y repositorios mantenidos.
-- Proponer prácticas progresivas, reproducibles y de bajo costo.
-- Integrar matemática, física, programación, electrónica, comunicaciones, control e instrumentación.
-- Mantener separadas las dos orientaciones y mostrar sus áreas de convergencia.
-- Registrar fuentes, licencias, estado de mantenimiento y nivel de verificación.
+- [Plan de estudios oficial RM 448/15 (PDF)](https://www.fie.undef.edu.ar/wp-content/uploads/2025/10/Plan-de-estudio-Electronica.pdf)
+- [Ingeniería Electrónica — FIE](https://www.fie.undef.edu.ar/ingenieria-electronica/)
+- [Campus Virtual FIE](https://campus.fie.undef.edu.ar/)
 
-## Plan de estudios
+## Índices académicos
 
-La carrera tiene una duración de cinco años. El repositorio toma como referencia el plan institucional RM 448/15:
+- [Mapa curricular y optativas](PLAN-OFICIAL/mapa-curricular.md)
+- [Primer año](PRIMER-ANIO/README.md)
+- [Segundo año](SEGUNDO-ANIO/README.md)
+- [Tercer año](TERCER-ANIO/README.md)
+- [Cuarto año](CUARTO-ANIO/README.md)
+- [Quinto año](QUINTO-ANIO/README.md)
+- [Orientación Control y Guiado](ORIENTACIONES/CONTROL-Y-GUIADO/README.md)
+- [Orientación Guerra Electrónica](ORIENTACIONES/GUERRA-ELECTRONICA/README.md)
 
-- [Plan de estudios oficial — FIE](https://www.fie.undef.edu.ar/wp-content/uploads/2025/10/Plan-de-estudio-Electronica.pdf)
-- [Página institucional de Ingeniería Electrónica](https://www.fie.undef.edu.ar/ingenieria-electronica/)
+## Recursos y trabajo práctico
 
-La transcripción inicial de materias y orientaciones se encuentra en [PLAN-OFICIAL/mapa-curricular.md](PLAN-OFICIAL/mapa-curricular.md). Antes de publicar guías por asignatura se deberán contrastar los contenidos con los programas analíticos vigentes y las indicaciones de cada cátedra.
-
-## Navegación
-
-- [Mapa curricular de los cinco años](PLAN-OFICIAL/mapa-curricular.md)
-- [Herramientas y repositorios recomendados](RECURSOS/repositorios-y-herramientas.md)
+- [Catálogo de repositorios y herramientas](RECURSOS/repositorios-y-herramientas.md)
+- [Fuentes institucionales](RECURSOS/fuentes-oficiales.md)
 - [Proyectos y prácticas sugeridas](PROYECTOS/README.md)
-- [Plan de trabajo del repositorio](ROADMAP.md)
-- [Cómo contribuir](CONTRIBUTING.md)
-- [Criterios de seguridad y uso responsable](SEGURIDAD.md)
+- [Plantilla de asignatura](PLANTILLAS/ASIGNATURA.md)
+- [Plantilla de práctica de laboratorio](PLANTILLAS/PRACTICA-LABORATORIO.md)
+- [Plantilla de proyecto](PLANTILLAS/PROYECTO.md)
 
-## Herramientas destacadas
+## Calidad, seguridad y licencias
+
+- [Roadmap y estado](ROADMAP.md)
+- [Contribuir](CONTRIBUTING.md)
+- [Seguridad y uso responsable](SEGURIDAD.md)
+- [Licencias](LICENCIAS.md)
+- [Citar el repositorio](CITATION.cff)
+
+## Herramientas principales
 
 | Área | Recursos |
 |---|---|
-| Matemática y cálculo científico | [SymPy](https://github.com/sympy/sympy), [SciPy](https://github.com/scipy/scipy), [GNU Octave](https://github.com/gnu-octave/octave) |
-| Circuitos y electrónica | [ngspice](https://github.com/ngspice/ngspice), [KiCad](https://www.kicad.org/), [LTspice](https://www.analog.com/ltspice) |
-| Electrónica digital y FPGA | [Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution), [Verilator](https://github.com/verilator/verilator), [cocotb](https://github.com/cocotb/cocotb), [Yosys](https://github.com/YosysHQ/yosys) |
-| Sistemas embebidos | [FreeRTOS](https://github.com/FreeRTOS/FreeRTOS-Kernel), [Zephyr](https://github.com/zephyrproject-rtos/zephyr), [pyOCD](https://github.com/pyocd/pyOCD) |
-| Señales y comunicaciones | [GNU Radio](https://github.com/gnuradio/gnuradio), [scikit-rf](https://github.com/scikit-rf/scikit-rf) |
-| Electromagnetismo | [openEMS](https://github.com/thliebig/openEMS) |
-| Diseño electrónico programático | [atopile](https://github.com/atopile/atopile), [tscircuit](https://github.com/tscircuit/tscircuit) |
+| Matemática y cálculo | [SymPy](https://github.com/sympy/sympy), [SciPy](https://github.com/scipy/scipy), [GNU Octave](https://github.com/gnu-octave/octave) |
+| Circuitos y PCB | [ngspice](https://github.com/ngspice/ngspice), [KiCad](https://www.kicad.org/), [LTspice](https://www.analog.com/ltspice) |
+| Digital y FPGA | [Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution), [Verilator](https://github.com/verilator/verilator), [cocotb](https://github.com/cocotb/cocotb), [Yosys](https://github.com/YosysHQ/yosys) |
+| Embebidos | [FreeRTOS](https://github.com/FreeRTOS/FreeRTOS-Kernel), [Zephyr](https://github.com/zephyrproject-rtos/zephyr), [pyOCD](https://github.com/pyocd/pyOCD) |
+| Señales y RF | [GNU Radio](https://github.com/gnuradio/gnuradio), [scikit-rf](https://github.com/scikit-rf/scikit-rf), [openEMS](https://github.com/thliebig/openEMS) |
 
-La selección es orientativa: cada herramienta debe evaluarse según el objetivo de aprendizaje, los requisitos del equipo y la licencia aplicable.
+La inclusión de una herramienta no implica aval institucional. Comprobar versión, licencia, requisitos y mantenimiento antes de adoptarla.
 
 ## Estados de verificación
 
-- **Verificado:** enlace, repositorio o documento consultado.
-- **Propuesto:** relación pedagógica sugerida; no confirmada por una cátedra.
-- **Pendiente:** requiere revisar documentación, versión, licencia o programa analítico.
-- **No oficial:** material creado por colaboradores de este repositorio.
+- **Verificado:** nombre, ubicación o enlace contrastado con fuente identificada.
+- **Propuesto:** recurso o actividad sugerida, no validada por una cátedra.
+- **Pendiente:** falta programa analítico, prueba real, bibliografía o revisión.
+- **Reproducido:** ejecutado con entorno y evidencia documentados.
+- **Revisado:** comprobado por una segunda persona.
 
-## Alcance y seguridad
+## Seguridad
 
-El contenido de Guerra Electrónica se limita a fundamentos, simulación, procesamiento de señales, mediciones, análisis académico y experimentación en entornos propios o expresamente autorizados. No se publicarán procedimientos para interferir, degradar o afectar sistemas reales.
+Las prácticas de RF y Guerra Electrónica se limitan a fundamentos, simulación, señales sintéticas o autorizadas, instrumentación y equipos propios. No se publican procedimientos para interferir, suplantar o degradar sistemas reales.
 
-## Contribuciones
+## Licencias y derechos
 
-Se aceptan correcciones, ejercicios, simulaciones, guías de laboratorio y mejoras documentales. Consultar [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Aviso
-
-Los nombres de universidades, organismos, proyectos y herramientas pertenecen a sus respectivos titulares. Los enlaces externos conducen a fuentes de terceros. La inclusión de un recurso no implica aval institucional ni garantía de continuidad.
+La documentación original se ofrece bajo CC BY 4.0 y el código propio solo bajo MIT cuando esté expresamente marcado. Los materiales de terceros conservan sus licencias. Los documentos institucionales se enlazan a su fuente y no se redistribuyen sin permiso. Ver [LICENCIAS.md](LICENCIAS.md).
 
 ---
 Proyecto comunitario independiente.
