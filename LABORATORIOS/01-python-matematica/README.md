@@ -2,7 +2,7 @@
 
 - Área relacionada: matemática, métodos numéricos y programación científica.
 - Nivel: inicial/intermedio.
-- Estado: **PENDIENTE DE REPRODUCCIÓN**.
+- Estado: **PENDIENTE DE REPRODUCCIÓN EN EQUIPOS DE REFERENCIA**.
 - Costo: cero; herramientas y bibliotecas de uso público.
 - Hardware: PC convencional; no requiere GPU ni instrumental.
 
@@ -11,20 +11,30 @@
 1. Resolver una expresión simbólica y evaluar su resultado numérico.
 2. Resolver un sistema lineal con SciPy.
 3. Comparar la solución numérica con una solución conocida.
-4. Registrar versiones y resultados para poder repetir el experimento.
+4. Ejecutar pruebas automáticas y registrar versiones para repetir el experimento.
 
 ## Herramientas
 
-- Python 3, distribución pública: <https://www.python.org/>
+- Python 3: <https://www.python.org/>
 - SymPy: <https://www.sympy.org/>
 - SciPy: <https://scipy.org/>
 - NumPy: <https://numpy.org/>
 
-Instalar desde los canales oficiales. Las bibliotecas son gratuitas y de código abierto. No se necesitan cuentas, claves API ni servicios alojados.
+Las herramientas y bibliotecas son gratuitas y de acceso público. No se necesitan cuentas, claves API ni servicios alojados. Consultar la política del repositorio para verificar las condiciones de cada dependencia.
+
+## Archivos incluidos
+
+| Archivo | Función |
+|---|---|
+| `requirements.txt` | Dependencias Python |
+| `simbolico.py` | Resolución de una raíz con SymPy |
+| `sistema.py` | Resolución de un sistema lineal con SciPy |
+| `test_laboratorio.py` | Pruebas automáticas |
+| `RESULTADOS-DE-REFERENCIA.md` | Valores de referencia y criterios |
 
 ## Preparación
 
-Crear un entorno virtual:
+Crear un entorno virtual desde este directorio:
 
 ```bash
 python -m venv .venv
@@ -39,7 +49,7 @@ Instalar dependencias:
 
 ```bash
 python -m pip install --upgrade pip
-python -m pip install sympy scipy numpy
+python -m pip install -r requirements.txt
 ```
 
 Registrar el entorno:
@@ -49,58 +59,37 @@ python --version
 python -m pip show sympy scipy numpy
 ```
 
-## Actividad A — cálculo simbólico
+## Ejecución
 
-Crear `simbolico.py`:
-
-```python
-import sympy as sp
-
-x = sp.symbols("x")
-f = x**3 - 2*x - 5
-raices = sp.solve(sp.Eq(f, 0), x)
-aproximacion = sp.nsolve(f, 2)
-
-print("Polinomio:", f)
-print("Raíces simbólicas:", raices)
-print("Raíz real aproximada:", aproximacion)
-print("Comprobación:", sp.N(f.subs(x, aproximacion)))
-```
-
-Ejecutar:
+Ejecutar las dos actividades:
 
 ```bash
 python simbolico.py
-```
-
-Resultado de referencia: debe encontrarse una raíz real cercana a 2.09455 y la sustitución en el polinomio debe dar un residuo numérico próximo a cero. Las raíces simbólicas pueden expresarse en forma exacta y no necesariamente como radicales simples.
-
-## Actividad B — sistema lineal
-
-Crear `sistema.py`:
-
-```python
-import numpy as np
-from scipy.linalg import solve
-
-A = np.array([[3.0, 1.0], [1.0, 2.0]])
-b = np.array([9.0, 8.0])
-
-x = solve(A, b)
-residuo = A @ x - b
-
-print("Solución:", x)
-print("Residuo:", residuo)
-print("Norma del residuo:", np.linalg.norm(residuo))
-```
-
-Ejecutar:
-
-```bash
 python sistema.py
 ```
 
-Resultado esperado: solución `[2. 3.]`; residuo y norma próximos a cero, con tolerancias de redondeo de punto flotante.
+Ejecutar las pruebas automáticas:
+
+```bash
+python -m unittest -v
+```
+
+La prueba automática comprueba la raíz aproximada del polinomio, el residuo de sustitución y la solución del sistema lineal.
+
+## Resultados esperados
+
+**Actividad A:** para (f(x)=x^3-2x-5), la raíz real es aproximadamente 2.0945514815. El residuo de sustituirla debe ser muy próximo a cero.
+
+**Actividad B:** para:
+
+[
+A=\begin{bmatrix}3&1\\1&2\end{bmatrix},\quad
+b=\begin{bmatrix}9\\8\end{bmatrix}
+]
+
+la solución es (x=[2,3]). El residuo (Ax-b) debe ser numéricamente próximo a cero.
+
+Los valores detallados están en [Resultados de referencia](RESULTADOS-DE-REFERENCIA.md). Por redondeo de punto flotante, no exigir igualdad binaria exacta.
 
 ## Análisis
 
@@ -108,22 +97,27 @@ Resultado esperado: solución `[2. 3.]`; residuo y norma próximos a cero, con t
 2. ¿Por qué se comprueba el residuo (Ax-b)?
 3. ¿Qué sucede si las filas de la matriz son linealmente dependientes?
 4. ¿Cómo influye el condicionamiento de una matriz en la precisión?
+5. ¿Por qué una prueba numérica usa tolerancias en lugar de igualdad exacta?
 
 ## Entregables
 
-- Los dos scripts.
-- Salida completa de ambos comandos.
+- Los archivos de código y pruebas.
+- Salida completa de los tres comandos de ejecución.
 - Versiones de Python, SymPy, SciPy y NumPy.
-- Sistema operativo, arquitectura y fecha.
+- Sistema operativo, arquitectura, CPU, RAM y fecha.
 - Comentario sobre diferencias entre resultado esperado y obtenido.
 
 ## Criterio de aprobación
 
-Los scripts deben ejecutarse sin errores y producir resultados compatibles con los valores de referencia. Si no se adjuntan logs del entorno real, mantener el estado pendiente.
+- Ambos scripts se ejecutan sin errores.
+- Las pruebas automáticas terminan con resultado satisfactorio.
+- Los resultados son compatibles con los valores de referencia.
+- Se conserva evidencia del entorno real de ejecución.
+
+La ejecución del CI en GitHub valida el entorno Linux definido en el workflow; no acredita todavía la instalación y ejecución en Windows ni en el equipo del estudiante. Mantener el estado pendiente hasta registrar esas pruebas locales.
 
 ## Fuentes
 
 - <https://docs.sympy.org/>
 - <https://docs.scipy.org/doc/scipy/>
 - <https://numpy.org/doc/stable/>
-- Licencias y condiciones: consultar los repositorios oficiales de cada dependencia.
