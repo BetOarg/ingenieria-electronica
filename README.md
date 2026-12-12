@@ -30,6 +30,7 @@ Organiza recursos, herramientas, prácticas y proyectos vinculados al Plan de Es
 ## Recursos y trabajo práctico
 
 - [Auditoría de herramientas gratuitas, acceso público y licencias](AUDITORIA-HERRAMIENTAS.md): dictámenes, límites y alternativas.
+- [Plan de validación técnica](PLAN-DE-VALIDACION-TECNICA.md): protocolo de instalación, pruebas reproducibles y evidencias por herramienta.
 
 - [Política de herramientas gratuitas y de acceso público](POLITICA-DE-HERRAMIENTAS.md): requisito obligatorio para incorporar o recomendar software, servicios y recursos.
 
