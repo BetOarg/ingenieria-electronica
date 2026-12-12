@@ -17,7 +17,7 @@
 - [x] Política obligatoria: herramientas gratuitas y de acceso público.
 - [x] Primera auditoría documental del catálogo, con dictámenes y condiciones.
 - [x] Plan de validación técnica reproducible publicado (las ejecuciones reales siguen pendientes).
-- [x] Cuatro guías de laboratorio iniciales: Python científico, ngspice, lógica digital y GNU Radio (publicación documental; no implica ejecución real).\n- [x] Laboratorio 01 ampliado con scripts ejecutables, dependencias, resultados de referencia y pruebas automáticas.\n- [x] Workflow extendido con un job que ejecuta el Laboratorio 01 en Ubuntu/Python 3.12 (no equivale a validación en Windows ni en el equipo del estudiante).
+- [x] Cuatro guías de laboratorio iniciales: Python científico, ngspice, lógica digital y GNU Radio (publicación documental; no implica ejecución real).\n- [x] Laboratorio 01 ampliado con scripts ejecutables, dependencias, resultados de referencia y pruebas automáticas.\n- [x] Laboratorio 02 ampliado con netlist RLC, verificador de mediciones y job de CI con ngspice en Ubuntu.\n- [x] Workflow extendido con un job que ejecuta el Laboratorio 01 en Ubuntu/Python 3.12 (no equivale a validación en Windows ni en el equipo del estudiante).
 
 ## Pendiente — no se puede completar responsablemente sin fuentes o ejecución real
 
