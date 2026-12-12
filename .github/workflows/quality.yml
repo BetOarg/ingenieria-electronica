@@ -101,3 +101,24 @@ jobs:
       - name: Run exhaustive testbench
         working-directory: LABORATORIOS/03-logisim-verilator-digital
         run: ./obj_dir/Vtb_full_adder
+
+  signal-processing-laboratory:
+    name: Synthetic signal processing tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: LABORATORIOS/04-gnuradio-senales/requirements.txt
+      - name: Install free dependencies
+        run: python -m pip install -r LABORATORIOS/04-gnuradio-senales/requirements.txt
+      - name: Run synthetic signal processing
+        working-directory: LABORATORIOS/04-gnuradio-senales
+        run: python signal_processing.py
+      - name: Run automated signal tests
+        working-directory: LABORATORIOS/04-gnuradio-senales
+        run: python -m unittest -v
