@@ -17,7 +17,7 @@
 
 Descargar Logisim Evolution desde su repositorio:
 
-https://github.com/logisim-evolution/logisim-evolution
+<https://github.com/logisim-evolution/logisim-evolution>
 
 Crear un circuito con entradas A, B y Cin y salidas S y Cout. Implementar:
 
@@ -86,11 +86,11 @@ endmodule
 
 Instalar Verilator desde la fuente oficial:
 
-https://github.com/verilator/verilator
+<https://github.com/verilator/verilator>
 
 La disponibilidad de un simulador de testbench con `--binary --timing` depende de la versión de Verilator. Consultar la documentación de la versión instalada:
 
-https://verilator.org/guide/latest/
+<https://verilator.org/guide/latest/>
 
 Comando orientativo para versiones que soportan esta opción:
 
@@ -126,6 +126,6 @@ Simulación digital local. No requiere programador, FPGA ni hardware externo.
 
 ## Fuentes
 
-- https://github.com/logisim-evolution/logisim-evolution
-- https://verilator.org/guide/latest/
-- https://github.com/verilator/verilator
+- <https://github.com/logisim-evolution/logisim-evolution>
+- <https://verilator.org/guide/latest/>
+- <https://github.com/verilator/verilator>
