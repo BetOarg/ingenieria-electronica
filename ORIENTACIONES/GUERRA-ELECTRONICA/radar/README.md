@@ -2,7 +2,7 @@
 
 - **Ubicación indicada en el plan:** Quinto año — optativa Guerra Electrónica
 - **Orientación:** Guerra Electrónica
-- **Fuente curricular:** [Plan oficial RM 448/15](../../PLAN-OFICIAL/mapa-curricular.md)
+- **Fuente curricular:** [Plan oficial RM 448/15](../../../PLAN-OFICIAL/mapa-curricular.md)
 - **Estado:** ficha inicial; programa analítico no verificado.
 
 > Material independiente y no oficial. No reproduce ni atribuye contenidos, objetivos, bibliografía o evaluaciones a la cátedra.
@@ -34,4 +34,4 @@ Pendientes de fuente oficial verificable.
 
 Denominación y ubicación basadas en el plan institucional enlazado. Programa analítico y materiales de cátedra pendientes.
 
-Usar la [plantilla](../../PLANTILLAS/ASIGNATURA.md) y las [pautas de contribución](../../CONTRIBUTING.md).
+Usar la [plantilla](../../../PLANTILLAS/ASIGNATURA.md) y las [pautas de contribución](../../../CONTRIBUTING.md).
