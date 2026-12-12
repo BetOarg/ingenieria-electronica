@@ -2,6 +2,7 @@
   "config": {
     "default": true,
     "MD009": false,
+    "MD012": false,
     "MD013": false,
     "MD024": { "siblings_only": true },
     "MD032": false,
