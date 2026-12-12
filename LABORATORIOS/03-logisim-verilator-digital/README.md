@@ -19,7 +19,8 @@
 | Archivo | Función |
 |---|---|
 | `full_adder.v` | Descripción Verilog del sumador |
-| `tb_full_adder.v` | Testbench para las ocho combinaciones |\n| `RESULTADOS-DE-REFERENCIA.md` | Tabla de verdad y evidencia de CI |
+| `tb_full_adder.v` | Testbench para las ocho combinaciones |
+| `RESULTADOS-DE-REFERENCIA.md` | Tabla de verdad y evidencia de CI |
  
 ## Parte A — diseño visual con Logisim Evolution
 
