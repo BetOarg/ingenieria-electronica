@@ -15,6 +15,7 @@
 - [x] Metadatos de citación.
 - [x] Workflow de calidad documental.
 - [x] Política obligatoria: herramientas gratuitas y de acceso público.
+- [x] Primera auditoría documental del catálogo, con dictámenes y condiciones.
 
 ## Pendiente — no se puede completar responsablemente sin fuentes o ejecución real
 
@@ -26,7 +27,8 @@
 - [ ] Ejecutar prácticas en software/hardware real y adjuntar evidencia.
 - [ ] Revisión técnica y pedagógica por pares.
 - [x] Ejecutar y revisar el primer CI; corregir hallazgos reales (run 24: ambos jobs exitosos).
-- [ ] Auditar individualmente todas las herramientas del catálogo: precio efectivo, acceso público, límites gratuitos, licencias, cuentas y dependencias.
+- [ ] Revalidar precios, términos, licencias y dependencias antes de cada ciclo académico.
+- [ ] Completar pruebas de instalación y ejecución reproducible de las herramientas aprobadas en Windows, Linux y equipos de referencia.
 - [ ] Sustituir o retirar cualquier recurso que no cumpla la política de gratuidad y acceso público.
 - [ ] Automatizar o realizar revisiones periódicas de enlaces, versiones, precios y licencias.
 
