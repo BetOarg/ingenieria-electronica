@@ -29,6 +29,8 @@ Organiza recursos, herramientas, prácticas y proyectos vinculados al Plan de Es
 
 ## Recursos y trabajo práctico
 
+- [Política de herramientas gratuitas y de acceso público](POLITICA-DE-HERRAMIENTAS.md): requisito obligatorio para incorporar o recomendar software, servicios y recursos.
+
 - [Catálogo de repositorios y herramientas](RECURSOS/repositorios-y-herramientas.md)
 - [Fuentes institucionales](RECURSOS/fuentes-oficiales.md)
 - [Proyectos y prácticas sugeridas](PROYECTOS/README.md)
@@ -54,7 +56,7 @@ Organiza recursos, herramientas, prácticas y proyectos vinculados al Plan de Es
 | Embebidos | [FreeRTOS](https://github.com/FreeRTOS/FreeRTOS-Kernel), [Zephyr](https://github.com/zephyrproject-rtos/zephyr), [pyOCD](https://github.com/pyocd/pyOCD) |
 | Señales y RF | [GNU Radio](https://github.com/gnuradio/gnuradio), [scikit-rf](https://github.com/scikit-rf/scikit-rf), [openEMS](https://github.com/thliebig/openEMS) |
 
-La inclusión de una herramienta no implica aval institucional. Comprobar versión, licencia, requisitos y mantenimiento antes de adoptarla.
+La inclusión de una herramienta no implica aval institucional. Todas las herramientas recomendadas deben cumplir la [política de gratuidad y acceso público](POLITICA-DE-HERRAMIENTAS.md); comprobar precio, límites, licencia, requisitos y mantenimiento antes de adoptarlas.
 
 ## Estados de verificación
 
