@@ -70,3 +70,17 @@ jobs:
       - name: Run automated tests
         working-directory: LABORATORIOS/01-python-matematica
         run: python -m unittest -v
+
+  ngspice-laboratory:
+    name: ngspice RLC simulation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install ngspice
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ngspice
+      - name: Run and verify RLC simulation
+        working-directory: LABORATORIOS/02-ngspice-circuitos
+        run: python3 verify_simulation.py
