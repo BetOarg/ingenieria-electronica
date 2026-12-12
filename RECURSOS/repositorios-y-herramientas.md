@@ -2,6 +2,10 @@
 
 Catálogo inicial de software, documentación y proyectos que pueden apoyar el estudio. La incorporación está sujeta a la [política de herramientas gratuitas y de acceso público](../POLITICA-DE-HERRAMIENTAS.md). La asociación con materias es una **propuesta pedagógica independiente**, no una recomendación oficial de la FIE.
 
+## Estado de auditoría
+
+La evaluación detallada está en [AUDITORIA-HERRAMIENTAS.md](AUDITORIA-HERRAMIENTAS.md). Los recursos condicionales no deben convertirse en dependencias obligatorias. Se deben preferir rutas locales y de código abierto; el costo de hardware se informa por separado.
+
 ## Matemática y computación científica
 
 | Recurso | Aplicación académica | Licencia / observación |
@@ -16,7 +20,7 @@ Catálogo inicial de software, documentación y proyectos que pueden apoyar el e
 |---|---|---|
 | [ngspice](https://github.com/ngspice/ngspice) | Simulación SPICE de circuitos analógicos y mixtos | Espejo GitHub de un proyecto cuyo desarrollo oficial se aloja en SourceForge; revisar licencia y versión en la fuente oficial |
 | [KiCad](https://www.kicad.org/) | Esquemáticos, diseño PCB y documentación de fabricación | Software libre; usar sitio y documentación oficial |
-| [LTspice](https://www.analog.com/ltspice) | Simulación de circuitos analógicos | Gratuito y propietario; verificar términos de licencia y disponibilidad pública. No es software libre. |
+| [LTspice](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html) | Simulación de circuitos analógicos | **Condicional:** gratuito y propietario. Licencia restringe modificación y redistribución; ngspice es la alternativa libre. |
 | [Falstad Circuit Simulator](https://www.falstad.com/circuit/) | Exploración interactiva de circuitos | Acceso web gratuito; revisar disponibilidad y condiciones del sitio. |
 | [atopile](https://github.com/atopile/atopile) | Diseño de hardware y PCB mediante código | MIT |
 | [tscircuit](https://github.com/tscircuit/tscircuit) | Diseño de circuitos/PCB con TypeScript | MIT |
@@ -26,7 +30,7 @@ Catálogo inicial de software, documentación y proyectos que pueden apoyar el e
 | Recurso | Aplicación académica | Licencia |
 |---|---|---|
 | [Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution) | Lógica combinacional, secuencial y arquitectura digital | GPL-3.0 |
-| [Verilator](https://github.com/verilator/verilator) | Simulación y lint de Verilog/SystemVerilog | Verificar licencia en el repositorio |
+| [Verilator](https://github.com/verilator/verilator) | Simulación y lint de Verilog/SystemVerilog | LGPL-3.0 o Perl Artistic 2.0; respetar la licencia aplicable. |
 | [cocotb](https://github.com/cocotb/cocotb) | Verificación de diseños HDL mediante Python | BSD-3-Clause |
 | [Yosys](https://github.com/YosysHQ/yosys) | Síntesis lógica RTL para FPGA/ASIC | ISC |
 
@@ -45,7 +49,7 @@ Catálogo inicial de software, documentación y proyectos que pueden apoyar el e
 | [GNU Radio](https://github.com/gnuradio/gnuradio) | Procesamiento digital de señales y experimentación SDR | GPL-3.0 |
 | [scikit-rf](https://github.com/scikit-rf/scikit-rf) | Análisis de redes RF y microondas en Python | BSD-3-Clause |
 | [openEMS](https://github.com/thliebig/openEMS) | Simulación electromagnética 3D | GPL-3.0 |
-| [pyadi-iio](https://github.com/analogdevicesinc/pyadi-iio) | Interfaz Python con hardware compatible de Analog Devices | Biblioteca pública; verificar licencia vigente. El hardware compatible puede tener costo y no es requisito para prácticas simuladas. |
+| [pyadi-iio](https://github.com/analogdevicesinc/pyadi-iio) | Interfaz Python con hardware compatible de Analog Devices | BSD; biblioteca gratuita. Hardware compatible puede tener costo: ofrecer datos/señales sintéticas. |
 
 ## Recursos generales
 
