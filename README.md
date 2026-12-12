@@ -1,6 +1,6 @@
-# Ingeniería Electrónica — FIE / UNDEF
+# Ingeniería Electrónica —
 
-Repositorio público e independiente de formación complementaria para Ingeniería Electrónica de la Facultad de Ingeniería del Ejército (FIE), Universidad de la Defensa Nacional (UNDEF), Argentina.
+Repositorio público e independiente de formación complementaria para Ingeniería Electrónica.
 
 Organiza recursos, herramientas, prácticas y proyectos vinculados al Plan de Estudios RM 448/15, cubriendo los cinco años y las orientaciones **Control y Guiado** y **Guerra Electrónica**.
 
