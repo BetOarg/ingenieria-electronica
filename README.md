@@ -29,11 +29,10 @@ Organiza recursos, herramientas, prácticas y proyectos vinculados al Plan de Es
 
 ## Recursos y trabajo práctico
 
+- [Colección de laboratorios reproducibles](LABORATORIOS/README.md): cuatro prácticas iniciales de Python científico, ngspice, lógica digital y GNU Radio.
 - [Auditoría de herramientas gratuitas, acceso público y licencias](AUDITORIA-HERRAMIENTAS.md): dictámenes, límites y alternativas.
 - [Plan de validación técnica](PLAN-DE-VALIDACION-TECNICA.md): protocolo de instalación, pruebas reproducibles y evidencias por herramienta.
-
 - [Política de herramientas gratuitas y de acceso público](POLITICA-DE-HERRAMIENTAS.md): requisito obligatorio para incorporar o recomendar software, servicios y recursos.
-
 - [Catálogo de repositorios y herramientas](RECURSOS/repositorios-y-herramientas.md)
 - [Fuentes institucionales](RECURSOS/fuentes-oficiales.md)
 - [Proyectos y prácticas sugeridas](PROYECTOS/README.md)
@@ -69,6 +68,8 @@ La inclusión de una herramienta no implica aval institucional. Todas las herram
 - **Reproducido:** ejecutado con entorno y evidencia documentados.
 - **Revisado:** comprobado por una segunda persona.
 
+Los laboratorios publicados son guías propuestas. No se consideran reproducidos hasta adjuntar evidencia de ejecución real.
+
 ## Seguridad
 
 Las prácticas de RF y Guerra Electrónica se limitan a fundamentos, simulación, señales sintéticas o autorizadas, instrumentación y equipos propios. No se publican procedimientos para interferir, suplantar o degradar sistemas reales.
@@ -78,4 +79,5 @@ Las prácticas de RF y Guerra Electrónica se limitan a fundamentos, simulación
 La documentación original se ofrece bajo CC BY 4.0 y el código propio solo bajo MIT cuando esté expresamente marcado. Los materiales de terceros conservan sus licencias. Los documentos institucionales se enlazan a su fuente y no se redistribuyen sin permiso. Ver [LICENCIAS.md](LICENCIAS.md).
 
 ---
+
 Proyecto comunitario independiente.
