@@ -17,6 +17,7 @@
 - [x] Política obligatoria: herramientas gratuitas y de acceso público.
 - [x] Primera auditoría documental del catálogo, con dictámenes y condiciones.
 - [x] Plan de validación técnica reproducible publicado (las ejecuciones reales siguen pendientes).
+- [x] Cuatro guías de laboratorio iniciales: Python científico, ngspice, lógica digital y GNU Radio (publicación documental; no implica ejecución real).
 
 ## Pendiente — no se puede completar responsablemente sin fuentes o ejecución real
 
@@ -24,10 +25,12 @@
 - [ ] Obtener programas analíticos vigentes y autorizados de todas las materias.
 - [ ] Incorporar objetivos, unidades, carga horaria, correlatividades y bibliografía con referencias exactas.
 - [ ] Crear apuntes originales y ejercicios por unidad.
-- [ ] Crear simulaciones con archivos fuente, instrucciones y resultados reproducibles.
-- [ ] Ejecutar prácticas en software/hardware real y adjuntar evidencia.
+- [ ] Ampliar las simulaciones con archivos fuente, instrucciones y resultados reproducibles.
+- [ ] Ejecutar cada laboratorio en Windows y/o Linux, adjuntar logs, versiones y evidencia, y revisar los resultados.
+- [ ] Ejecutar prácticas en software/hardware real y adjuntar evidencia cuando el objetivo lo requiera.
 - [ ] Revisión técnica y pedagógica por pares.
 - [x] Ejecutar y revisar el primer CI; corregir hallazgos reales (run 24: ambos jobs exitosos).
+- [x] CI posterior al plan técnico: run 48, ambos jobs exitosos (Markdown lint/enlaces y estructura curricular).
 - [ ] Revalidar precios, términos, licencias y dependencias antes de cada ciclo académico.
 - [ ] Ejecutar y documentar las pruebas definidas en [PLAN-DE-VALIDACION-TECNICA.md](PLAN-DE-VALIDACION-TECNICA.md) en Windows, Linux y equipos de referencia.
 - [ ] Sustituir o retirar cualquier recurso que no cumpla la política de gratuidad y acceso público.
