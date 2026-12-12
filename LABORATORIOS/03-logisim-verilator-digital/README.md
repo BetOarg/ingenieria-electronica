@@ -2,17 +2,25 @@
 
 - Área relacionada: sistemas digitales, lógica y diseño de hardware.
 - Nivel: inicial/intermedio.
-- Estado: **PENDIENTE DE REPRODUCCIÓN**.
+- Estado: **PENDIENTE DE REPRODUCCIÓN EN EQUIPOS PERSONALES**.
 - Costo: cero; herramientas de acceso público.
 - Hardware: no requiere FPGA ni placa física.
 
 ## Objetivos
 
 1. Diseñar un sumador completo de 1 bit.
-2. Construir y verificar la tabla de verdad.
+2. Construir y verificar su tabla de verdad.
 3. Describir el circuito en Verilog.
 4. Ejecutar una prueba exhaustiva con Verilator.
+5. Comparar la simulación HDL con el diseño visual de Logisim Evolution.
 
+## Archivos incluidos
+
+| Archivo | Función |
+|---|---|
+| `full_adder.v` | Descripción Verilog del sumador |
+| `tb_full_adder.v` | Testbench para las ocho combinaciones |
+ 
 ## Parte A — diseño visual con Logisim Evolution
 
 Descargar Logisim Evolution desde su repositorio:
@@ -21,8 +29,13 @@ Descargar Logisim Evolution desde su repositorio:
 
 Crear un circuito con entradas A, B y Cin y salidas S y Cout. Implementar:
 
-- (S=A\oplus B\oplus Cin)
-- (Cout=(A\land B)\lor(Cin\land(A\oplus B)))
+[
+S=A\oplus B\oplus Cin
+]
+
+[
+Cout=(A\land B)\lor(Cin\land(A\oplus B))
+]
 
 Probar las ocho combinaciones posibles. La tabla esperada es:
 
@@ -39,86 +52,52 @@ Probar las ocho combinaciones posibles. La tabla esperada es:
 
 Guardar el archivo nativo del proyecto y una captura de la tabla o circuito.
 
-## Parte B — descripción Verilog
+## Parte B — simulación Verilog con Verilator
 
-Crear `full_adder.v`:
+Instalar Verilator desde su fuente oficial:
 
-```verilog
-module full_adder(
-    input  wire a,
-    input  wire b,
-    input  wire cin,
-    output wire sum,
-    output wire cout
-);
-    assign sum  = a ^ b ^ cin;
-    assign cout = (a & b) | (cin & (a ^ b));
-endmodule
-```
+- <https://github.com/verilator/verilator>
+- <https://verilator.org/guide/latest/>
 
-Crear `tb_full_adder.v`:
-
-```verilog
-module tb_full_adder;
-    reg a, b, cin;
-    wire sum, cout;
-    integer i;
-
-    full_adder dut(.a(a), .b(b), .cin(cin), .sum(sum), .cout(cout));
-
-    initial begin
-        for (i = 0; i < 8; i = i + 1) begin
-            {a, b, cin} = i[2:0];
-            #1;
-            if ({cout, sum} !== (a + b + cin)) begin
-                $display("FAIL a=%b b=%b cin=%b sum=%b cout=%b",
-                         a, b, cin, sum, cout);
-                $fatal(1);
-            end
-        end
-        $display("PASS: all 8 input combinations");
-        $finish;
-    end
-endmodule
-```
-
-## Parte C — ejecución con Verilator
-
-Instalar Verilator desde la fuente oficial:
-
-<https://github.com/verilator/verilator>
-
-La disponibilidad de un simulador de testbench con `--binary --timing` depende de la versión de Verilator. Consultar la documentación de la versión instalada:
-
-<https://verilator.org/guide/latest/>
-
-Comando orientativo para versiones que soportan esta opción:
+Desde este directorio, compilar el módulo y el testbench:
 
 ```bash
-verilator --binary --timing --top-module tb_full_adder full_adder.v tb_full_adder.v
+verilator --binary --timing --top-module tb_full_adder --Mdir obj_dir full_adder.v tb_full_adder.v
 ```
 
-Ejecutar el binario generado en `obj_dir`:
+Ejecutar el programa generado:
 
 - Linux: `./obj_dir/Vtb_full_adder`
 - Windows: `obj_dir\\Vtb_full_adder.exe` si la instalación y el generador configurado producen ese ejecutable.
 
-Resultado esperado: `PASS: all 8 input combinations`. Si la versión no admite el flujo de testbench indicado, documentar el método alternativo oficial; no considerar la compilación sola como prueba funcional.
+Resultado esperado:
 
-## Preguntas
+```text
+PASS: all 8 input combinations
+- tb_full_adder.v:...: Verilog $finish
+```
+
+El testbench comprueba las ocho combinaciones y termina con error si una salida no coincide con el resultado esperado. El workflow de CI instala Verilator en Ubuntu, compila y ejecuta exactamente estos archivos.
+
+## Análisis
 
 1. ¿Por qué un sumador completo necesita una entrada de acarreo?
 2. ¿Qué diferencia existe entre asignación continua y asignación procedural?
 3. ¿Qué detecta el operador de comparación case inequality `!==`?
 4. ¿Por qué conviene verificar exhaustivamente un circuito con pocas entradas?
+5. ¿Qué diferencias prácticas hay entre una simulación visual y una verificación HDL?
 
 ## Entregables
 
-- Archivo nativo de Logisim.
+- Archivo nativo de Logisim Evolution.
 - `full_adder.v` y `tb_full_adder.v`.
-- Log de Verilator con las ocho combinaciones.
-- Versiones, sistema operativo y método de instalación.
+- Log de compilación y ejecución de Verilator.
+- Versiones, sistema operativo y arquitectura.
 - Evidencia de coincidencia entre simulación visual y HDL.
+
+## Criterio de aprobación
+
+La simulación Verilator debe compilar, ejecutar y verificar las ocho combinaciones. La prueba de CI acredita el flujo en Ubuntu, pero no acredita todavía Logisim ni la instalación en Windows o en el equipo del estudiante. Mantener esos puntos pendientes hasta adjuntar evidencia local.
 
 ## Seguridad
 
