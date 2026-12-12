@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   markdown:
-    name: Markdown lint
+    name: Markdown lint and links
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -21,8 +21,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Check Markdown files
+      - name: Check Markdown style
         run: npx --yes markdownlint-cli2@0.17.2 "**/*.md" "#node_modules"
+      - name: Check internal Markdown links
+        run: python3 scripts/check_internal_links.py
 
   curriculum-structure:
     name: Curriculum structure
