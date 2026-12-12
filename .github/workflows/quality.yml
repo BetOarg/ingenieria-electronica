@@ -1,0 +1,46 @@
+name: Documentation quality
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  markdown:
+    name: Markdown lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check Markdown files
+        run: npx --yes markdownlint-cli2@0.17.2 "**/*.md" "#node_modules"
+
+  curriculum-structure:
+    name: Curriculum structure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Verify required files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s README.md
+          test -s PLAN-OFICIAL/mapa-curricular.md
+          test -s RECURSOS/repositorios-y-herramientas.md
+          test -s SEGURIDAD.md
+          test -s CONTRIBUTING.md
+          test -s CITATION.cff
+          test -s ROADMAP.md
+          test -s ORIENTACIONES/CONTROL-Y-GUIADO/README.md
+          test -s ORIENTACIONES/GUERRA-ELECTRONICA/README.md
+          echo "Required documentation files are present."
