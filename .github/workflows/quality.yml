@@ -37,6 +37,7 @@ jobs:
         run: |
           set -euo pipefail
           test -s README.md
+          test -s GUIA-DE-USO.md
           test -s PLAN-OFICIAL/mapa-curricular.md
           test -s RECURSOS/repositorios-y-herramientas.md
           test -s SEGURIDAD.md
