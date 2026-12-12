@@ -84,3 +84,20 @@ jobs:
       - name: Run and verify RLC simulation
         working-directory: LABORATORIOS/02-ngspice-circuitos
         run: python3 verify_simulation.py
+
+  verilator-laboratory:
+    name: Verilator full adder verification
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install Verilator
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y verilator
+      - name: Compile Verilog testbench
+        working-directory: LABORATORIOS/03-logisim-verilator-digital
+        run: verilator --binary --timing --top-module tb_full_adder --Mdir obj_dir full_adder.v tb_full_adder.v
+      - name: Run exhaustive testbench
+        working-directory: LABORATORIOS/03-logisim-verilator-digital
+        run: ./obj_dir/Vtb_full_adder
