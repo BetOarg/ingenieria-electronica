@@ -1,0 +1,3 @@
+# Dependencias gratuitas y de acceso público.
+numpy>=1.26
+scipy>=1.11
