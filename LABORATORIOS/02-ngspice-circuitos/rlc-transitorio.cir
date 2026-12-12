@@ -1,6 +1,6 @@
 * RLC series circuit: 1 V step, output measured across capacitor
 * R = 10 ohm, L = 10 mH, C = 100 uF
-V1 in 0 PULSE(0 1 0 1u 1u 10m 20m)
+V1 in 0 PULSE(0 1 0 1u 1u 100m 200m)
 R1 in n1 10
 L1 n1 out 10m
 C1 out 0 100u
