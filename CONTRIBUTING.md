@@ -11,6 +11,7 @@ Las contribuciones deben mejorar la calidad técnica, la trazabilidad y la utili
 - Prácticas de laboratorio seguras y reproducibles.
 - Bibliografía y documentación oficial.
 - Correcciones de enlaces, versiones y licencias.
+- Evaluaciones de herramientas gratuitas y de acceso público, con alternativas libres.
 
 ## Reglas
 
@@ -22,6 +23,7 @@ Las contribuciones deben mejorar la calidad técnica, la trazabilidad y la utili
 6. Documentar errores, incertidumbre, limitaciones y condiciones de reproducción.
 7. No incluir credenciales, claves API, datos personales ni información sensible.
 8. Respetar las pautas de [SEGURIDAD.md](SEGURIDAD.md).
+9. Toda herramienta o servicio recomendado debe cumplir [POLITICA-DE-HERRAMIENTAS.md](POLITICA-DE-HERRAMIENTAS.md): no puede exigir pagos para la actividad propuesta; deben declararse cuentas, límites gratuitos, dependencias, licencias y funciones premium.
 
 ## Estructura sugerida para una materia
 
