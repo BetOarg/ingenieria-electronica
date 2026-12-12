@@ -14,6 +14,7 @@
 - [x] Licencias separadas para documentación y código.
 - [x] Metadatos de citación.
 - [x] Workflow de calidad documental.
+- [x] Política obligatoria: herramientas gratuitas y de acceso público.
 
 ## Pendiente — no se puede completar responsablemente sin fuentes o ejecución real
 
@@ -25,7 +26,9 @@
 - [ ] Ejecutar prácticas en software/hardware real y adjuntar evidencia.
 - [ ] Revisión técnica y pedagógica por pares.
 - [x] Ejecutar y revisar el primer CI; corregir hallazgos reales (run 24: ambos jobs exitosos).
-- [ ] Automatizar o realizar revisiones periódicas de enlaces, versiones y licencias.
+- [ ] Auditar individualmente todas las herramientas del catálogo: precio efectivo, acceso público, límites gratuitos, licencias, cuentas y dependencias.
+- [ ] Sustituir o retirar cualquier recurso que no cumpla la política de gratuidad y acceso público.
+- [ ] Automatizar o realizar revisiones periódicas de enlaces, versiones, precios y licencias.
 
 ## Criterio de calidad por materia
 
