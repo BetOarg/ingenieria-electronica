@@ -46,7 +46,7 @@ Una ficha de asignatura es un punto de partida organizativo. Su existencia no si
 
 ## 4. Cómo usar las plantillas
 
-En la carpeta [PLANTILLAS](PLANTILLAS/) se encuentran los modelos reutilizables:
+En la carpeta [plantilla de asignatura](PLANTILLAS/ASIGNATURA.md) se encuentran los modelos reutilizables:
 
 - [Asignatura](PLANTILLAS/ASIGNATURA.md): para registrar datos de la materia, objetivos, unidades, bibliografía, recursos y estado de validación.
 - [Práctica de laboratorio](PLANTILLAS/PRACTICA-LABORATORIO.md): para documentar objetivos, elementos utilizados, procedimiento, mediciones, resultados y conclusiones.
