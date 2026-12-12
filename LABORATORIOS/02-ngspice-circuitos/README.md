@@ -29,8 +29,8 @@ Valores de referencia:
 
 Descargar ngspice desde su sitio o repositorio oficial:
 
-- https://ngspice.sourceforge.io/
-- https://github.com/ngspice/ngspice
+- <https://ngspice.sourceforge.io/>
+- <https://github.com/ngspice/ngspice>
 
 Usar paquetes de distribución o binarios oficiales disponibles para el sistema operativo. Registrar versión con `ngspice --version`. No descargar ejecutables de sitios no oficiales.
 
@@ -99,5 +99,5 @@ La práctica es enteramente simulada. No conectar fuentes ni componentes reales 
 
 ## Fuentes
 
-- https://ngspice.sourceforge.io/docs.html
-- https://github.com/ngspice/ngspice
+- <https://ngspice.sourceforge.io/docs.html>
+- <https://github.com/ngspice/ngspice>
