@@ -15,10 +15,10 @@
 
 ## Herramientas
 
-- Python 3, distribución pública: https://www.python.org/
-- SymPy: https://www.sympy.org/
-- SciPy: https://scipy.org/
-- NumPy: https://numpy.org/
+- Python 3, distribución pública: <https://www.python.org/>
+- SymPy: <https://www.sympy.org/>
+- SciPy: <https://scipy.org/>
+- NumPy: <https://numpy.org/>
 
 Instalar desde los canales oficiales. Las bibliotecas son gratuitas y de código abierto. No se necesitan cuentas, claves API ni servicios alojados.
 
@@ -123,7 +123,7 @@ Los scripts deben ejecutarse sin errores y producir resultados compatibles con l
 
 ## Fuentes
 
-- https://docs.sympy.org/
-- https://docs.scipy.org/doc/scipy/
-- https://numpy.org/doc/stable/
+- <https://docs.sympy.org/>
+- <https://docs.scipy.org/doc/scipy/>
+- <https://numpy.org/doc/stable/>
 - Licencias y condiciones: consultar los repositorios oficiales de cada dependencia.
