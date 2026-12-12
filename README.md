@@ -12,6 +12,10 @@ Organiza recursos, herramientas, prácticas y proyectos vinculados al Plan de Es
 - [Ingeniería Electrónica — FIE](https://www.fie.undef.edu.ar/ingenieria-electronica/)
 - [Campus Virtual FIE](https://campus.fie.undef.edu.ar/)
 
+## Guía para estudiantes
+
+- [Cómo utilizar este repositorio](GUIA-DE-USO.md): recorrido inicial, estudio por asignatura, plantillas, herramientas y contribuciones.
+
 ## Índices académicos
 
 - [Mapa curricular y optativas](PLAN-OFICIAL/mapa-curricular.md)
