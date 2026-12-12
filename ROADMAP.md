@@ -24,7 +24,7 @@
 - [ ] Crear simulaciones con archivos fuente, instrucciones y resultados reproducibles.
 - [ ] Ejecutar prácticas en software/hardware real y adjuntar evidencia.
 - [ ] Revisión técnica y pedagógica por pares.
-- [ ] Ejecutar y revisar el primer CI; corregir hallazgos reales.
+- [x] Ejecutar y revisar el primer CI; corregir hallazgos reales (run 24: ambos jobs exitosos).
 - [ ] Automatizar o realizar revisiones periódicas de enlaces, versiones y licencias.
 
 ## Criterio de calidad por materia
