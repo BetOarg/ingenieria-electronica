@@ -58,12 +58,16 @@ Al crear material nuevo, conservar la estructura de la plantilla y completar ún
 
 El catálogo de [recursos y repositorios](RECURSOS/repositorios-y-herramientas.md) sirve como índice para explorar herramientas de cálculo, simulación, diseño electrónico, sistemas digitales, sistemas embebidos y procesamiento de señales.
 
+La regla del repositorio es que toda herramienta recomendada debe ser gratuita y de acceso público para la actividad propuesta. Consultá la [política de herramientas](POLITICA-DE-HERRAMIENTAS.md).
+
 Antes de instalar o utilizar una herramienta:
 
-- Consultá su documentación oficial.
-- Verificá que sea compatible con tu sistema operativo y equipo.
-- Revisá la licencia y las condiciones de uso.
-- Registrá la versión utilizada en cada práctica.
+- Confirmá que la función necesaria no exige pago, suscripción, prueba temporal ni créditos pagos.
+- Revisá si requiere cuenta, API key, conexión permanente o hardware adicional.
+- Identificá límites del nivel gratuito y funciones reservadas a planes premium.
+- Verificá licencia, documentación, compatibilidad y requisitos de tu equipo.
+- Registrá versión y fecha de verificación.
+- Si solo una parte del servicio es gratuita, indicá exactamente qué funciones se pueden usar sin pagar.
 - No confundas la inclusión en este catálogo con un aval institucional.
 
 Cuando una actividad requiera hardware, instrumental o instalaciones, no sustituyas una medición real por una simulación sin indicarlo expresamente.
