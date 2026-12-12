@@ -1,40 +1,36 @@
-# Roadmap
+# Roadmap y estado del repositorio
 
-## Etapa 1 — Base documental
+## Base estructural publicada
 
-- [x] Crear repositorio público.
-- [x] Publicar presentación, alcance y límites.
-- [x] Transcribir mapa curricular de referencia.
-- [x] Publicar catálogo inicial de herramientas y repositorios.
-- [x] Definir criterios de contribución y seguridad.
-- [ ] Revisar el mapa curricular contra el PDF institucional y confirmar cualquier cambio posterior.
-- [ ] Incorporar correlatividades solo desde una fuente oficial verificable.
+- [x] Repositorio público y README navegable.
+- [x] Referencia curricular institucional RM 448/15.
+- [x] Índices de los cinco años.
+- [x] Índices y fichas de las dos orientaciones.
+- [x] Fichas iniciales para las asignaturas identificadas en el plan.
+- [x] Catálogo de herramientas y repositorios técnicos.
+- [x] Fuentes institucionales y pautas de derechos de autor.
+- [x] Plantillas de asignatura, laboratorio y proyecto.
+- [x] Políticas de contribución y seguridad.
+- [x] Licencias separadas para documentación y código.
+- [x] Metadatos de citación.
+- [x] Workflow de calidad documental.
 
-## Etapa 2 — Materias y programas
+## Pendiente — no se puede completar responsablemente sin fuentes o ejecución real
 
-- [ ] Crear índice por año y materia.
-- [ ] Obtener o enlazar programas analíticos autorizados y vigentes.
-- [ ] Registrar objetivos, unidades temáticas y bibliografía por materia.
-- [ ] Mapear recursos a unidades concretas, indicando que el vínculo es una propuesta.
-- [ ] Revisar las dos orientaciones con documentación académica disponible.
+- [ ] Confirmar con Secretaría Académica la vigencia del plan y la oferta actual de optativas.
+- [ ] Obtener programas analíticos vigentes y autorizados de todas las materias.
+- [ ] Incorporar objetivos, unidades, carga horaria, correlatividades y bibliografía con referencias exactas.
+- [ ] Crear apuntes originales y ejercicios por unidad.
+- [ ] Crear simulaciones con archivos fuente, instrucciones y resultados reproducibles.
+- [ ] Ejecutar prácticas en software/hardware real y adjuntar evidencia.
+- [ ] Revisión técnica y pedagógica por pares.
+- [ ] Ejecutar y revisar el primer CI; corregir hallazgos reales.
+- [ ] Automatizar o realizar revisiones periódicas de enlaces, versiones y licencias.
 
-## Etapa 3 — Prácticas reproducibles
+## Criterio de calidad por materia
 
-- [ ] Publicar ejercicios resueltos de matemática y física.
-- [ ] Crear prácticas de simulación de circuitos.
-- [ ] Crear ejercicios de lógica digital y verificación.
-- [ ] Crear prácticas de programación embebida.
-- [ ] Crear prácticas de procesamiento de señales y mediciones.
-- [ ] Documentar proyectos integradores.
+Una ficha no se considera académicamente completa por existir una carpeta. Debe incluir programa analítico contrastado, bibliografía trazable, materiales originales, actividades reproducibles y revisión técnica. Las fichas actuales son scaffolds organizativos y no cursos completos.
 
-## Etapa 4 — Calidad y mantenimiento
+## Criterio de cierre
 
-- [ ] Incorporar plantillas de informes y proyectos.
-- [ ] Automatizar comprobación de enlaces externos.
-- [ ] Añadir metadatos de versión y licencia a cada recurso.
-- [ ] Revisar periódicamente dependencias, herramientas y repositorios.
-- [ ] Incorporar revisión por pares a las guías técnicas.
-
-## Criterio de finalización
-
-Una materia no se considera completa por tener solo un enlace. Su carpeta debe incluir identificación curricular verificada, objetivos basados en fuente, recursos justificados, al menos una actividad reproducible y bibliografía trazable. El contenido de cátedra solo se incorpora con autorización o desde fuentes públicas legítimas.
+La estructura documental está publicada. El contenido académico solo podrá marcarse completo cuando se resuelvan los pendientes dependientes de fuentes oficiales, revisión humana y pruebas reales. No se declararán como ejecutados trabajos que no se hayan realizado.
