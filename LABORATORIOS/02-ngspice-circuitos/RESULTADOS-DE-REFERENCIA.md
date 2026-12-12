@@ -45,3 +45,15 @@ python verify_simulation.py
 El script genera `ngspice-run.log`, extrae las mediciones y falla si no se encuentran o quedan fuera de los límites.
 
 La prueba de CI ejecuta el mismo netlist en Ubuntu. Para declarar validación en un equipo personal, registrar además sistema operativo, versión de ngspice y log obtenido localmente.
+
+## Ejecución automatizada observada
+
+En GitHub Actions, sobre Ubuntu 26.04 con ngspice 45.2, el flujo de trabajo ejecutó el netlist y obtuvo:
+
+- Tensión del capacitor a 19 ms: **1.000084 V**.
+- Pico de tensión: **1.163038 V**.
+- Resultado del verificador: **PASS**.
+
+Evidencia: [GitHub Actions — run 48987974540](https://github.com/BetOarg/ingenieria-electronica/actions/runs/48987974540).
+
+Esta evidencia corresponde al runner Linux de GitHub. No acredita todavía la ejecución en Windows ni en el equipo del estudiante.
