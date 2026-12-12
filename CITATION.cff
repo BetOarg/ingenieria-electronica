@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si utilizás este repositorio, citá el proyecto y la versión consultada."
+title: "Ingeniería Electrónica FIE — Recursos formativos independientes"
+type: software
+authors:
+  - family-names: "Lucchetta"
+    given-names: "Alberto"
+repository-code: "https://github.com/BetOarg/ingenier-a-electr-nica-"
+url: "https://github.com/BetOarg/ingenier-a-electr-nica-"
+license: CC-BY-4.0
