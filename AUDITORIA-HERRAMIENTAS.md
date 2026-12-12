@@ -56,23 +56,23 @@
 
 ## Fuentes verificadas
 
-- SymPy: https://github.com/sympy/sympy
-- SciPy: https://github.com/scipy/scipy.org/blob/main/LICENSE
-- KiCad: https://www.kicad.org/about/licenses/
-- LTspice: https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html
-- Acuerdo de licencia LTspice: https://ltspice.analog.com/software/License.pdf
-- Falstad: https://www.falstad.com/circuit/about.html
-- atopile: https://github.com/atopile/atopile
-- Verilator: https://github.com/verilator/verilator
-- cocotb: https://www.cocotb.org/
-- FreeRTOS: https://freertos.org/Documentation/02-Kernel/01-About-the-FreeRTOS-kernel/04-Licensing
-- Zephyr: https://github.com/zephyrproject-rtos/zephyr
-- pyOCD: https://github.com/pyocd/pyOCD
-- scikit-rf: https://scikit-rf.org/about
-- Wokwi precios: https://wokwi.com/pricing
-- Wokwi términos: https://wokwi.com/legal/terms
-- awesome-electronics: https://github.com/kitspace/awesome-electronics
-- Awesome Embedded: https://github.com/nhivp/Awesome-Embedded
-- Embedded Engineering Roadmap: https://github.com/m3y54m/Embedded-Engineering-Roadmap
+- SymPy: <https://github.com/sympy/sympy>
+- SciPy: <https://github.com/scipy/scipy.org/blob/main/LICENSE>
+- KiCad: <https://www.kicad.org/about/licenses/>
+- LTspice: <https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html>
+- Acuerdo de licencia LTspice: <https://ltspice.analog.com/software/License.pdf>
+- Falstad: <https://www.falstad.com/circuit/about.html>
+- atopile: <https://github.com/atopile/atopile>
+- Verilator: <https://github.com/verilator/verilator>
+- cocotb: <https://www.cocotb.org/>
+- FreeRTOS: <https://freertos.org/Documentation/02-Kernel/01-About-the-FreeRTOS-kernel/04-Licensing>
+- Zephyr: <https://github.com/zephyrproject-rtos/zephyr>
+- pyOCD: <https://github.com/pyocd/pyOCD>
+- scikit-rf: <https://scikit-rf.org/about>
+- Wokwi precios: <https://wokwi.com/pricing>
+- Wokwi términos: <https://wokwi.com/legal/terms>
+- awesome-electronics: <https://github.com/kitspace/awesome-electronics>
+- Awesome Embedded: <https://github.com/nhivp/Awesome-Embedded>
+- Embedded Engineering Roadmap: <https://github.com/m3y54m/Embedded-Engineering-Roadmap>
 
 **Fecha de consulta de las fuentes web:** 12/12/2026. Los precios, términos y licencias pueden cambiar; verificar antes de cada curso o práctica.
