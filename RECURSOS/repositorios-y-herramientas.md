@@ -56,7 +56,12 @@ La evaluación detallada está en [AUDITORIA-HERRAMIENTAS.md](AUDITORIA-HERRAMIE
 - [awesome-electronics](https://github.com/kitspace/awesome-electronics): colección curada de recursos de electrónica (CC0-1.0).
 - [Awesome Embedded](https://github.com/nhivp/Awesome-Embedded): recopilación de recursos de sistemas embebidos (Unlicense).
 - [Embedded Engineering Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap): ruta de aprendizaje para ingeniería embebida (CC BY-SA 4.0).
-- [Wokwi](https://wokwi.com/): simulador web de electrónica y microcontroladores. Usar únicamente funciones disponibles sin pago; verificar límites, registro y funciones premium antes de asignarlo a una práctica.
+- [Python](https://www.python.org/): lenguaje y entorno local gratuito; revisar las licencias de cada paquete instalado.
+- [Wokwi](https://wokwi.com/): simulador web. **Condicional:** nivel gratuito con restricciones; Community se orienta a proyectos open source y públicos. Varias funciones y usos requieren planes pagos; no usar como requisito obligatorio.
+
+## Recursos en evaluación
+
+- [ROS 2](https://github.com/ros2/ros2): código público; **pendiente de evaluación** de distribución, paquetes, simuladores, requisitos y licencias de dependencias antes de recomendarlo en Control y Guiado.
 
 ## Mapeo pedagógico sugerido
 
