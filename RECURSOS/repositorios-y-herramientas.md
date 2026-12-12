@@ -4,7 +4,7 @@ Catálogo inicial de software, documentación y proyectos que pueden apoyar el e
 
 ## Estado de auditoría
 
-La evaluación detallada está en [AUDITORIA-HERRAMIENTAS.md](AUDITORIA-HERRAMIENTAS.md). Los recursos condicionales no deben convertirse en dependencias obligatorias. Se deben preferir rutas locales y de código abierto; el costo de hardware se informa por separado.
+La evaluación detallada está en [AUDITORIA-HERRAMIENTAS.md](../AUDITORIA-HERRAMIENTAS.md). Los recursos condicionales no deben convertirse en dependencias obligatorias. Se deben preferir rutas locales y de código abierto; el costo de hardware se informa por separado.
 
 ## Matemática y computación científica
 
