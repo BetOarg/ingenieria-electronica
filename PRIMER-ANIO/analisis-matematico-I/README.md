@@ -23,7 +23,7 @@
 | Programa | Provisional | Pendiente de contraste con programa analítico oficial. |
 | Apuntes | Primera versión ampliada | Seis unidades; incorporados asíntotas, teoremas, derivación implícita, Newton y valor medio. Requiere revisión académica. |
 | Ejercicios | Colección inicial ampliada | 28 ejercicios resueltos de las seis unidades; requiere revisión y más práctica autónoma. |
-| Práctica | CI verificado | Código y seis pruebas automáticas ejecutadas correctamente en GitHub Actions; Windows local pendiente. |
+| Prácticas | CI verificado | Dos prácticas; seis y cinco pruebas unitarias respectivamente, ejecutadas correctamente en GitHub Actions. Windows local pendiente. |
 | Bibliografía | Complementaria | No se conoce la bibliografía oficial de la cátedra. |
 | Evaluación | Propuesta | No representa el régimen oficial de aprobación. |
 
@@ -35,7 +35,7 @@ La práctica utiliza únicamente Python estándar. No requiere hardware, servici
 
 - Obtener el programa analítico vigente y confirmar unidades, objetivos, carga horaria, correlatividades y bibliografía.
 - Revisar exactitud matemática y adecuación pedagógica de apuntes y soluciones.
-- Ejecutar la práctica en Windows local y registrar versión de Python, comandos y resultados.
+- Ejecutar ambas prácticas en Windows local y registrar versión de Python, comandos y resultados.
 - Ampliar ejercicios autónomos, autoevaluaciones y una segunda práctica.
 - Solicitar revisión por un docente o profesional del área.
 
