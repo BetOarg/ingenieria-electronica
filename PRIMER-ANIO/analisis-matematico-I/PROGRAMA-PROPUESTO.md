@@ -123,9 +123,9 @@ No se asignan porcentajes, condiciones de promoción ni régimen de aprobación:
 
 ## 8. Bibliografía y recursos abiertos
 
-- OpenStax, *Calculus Volume 1*. Texto gratuito en web y PDF; cubre funciones, límites, derivadas e integración. Consultar la licencia y atribución antes de reutilizar o adaptar material: https://openstax.org/details/books/calculus-volume-1
-- MIT OpenCourseWare, *18.01SC Single Variable Calculus*. Curso abierto con apuntes, ejercicios y soluciones: https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/
-- MIT OpenCourseWare, *18.01 Calculus I*. Material universitario de cálculo de una variable: https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/
+- OpenStax, *Calculus Volume 1*. Texto gratuito en web y PDF; cubre funciones, límites, derivadas e integración. Consultar la licencia y atribución antes de reutilizar o adaptar material: [OpenStax Calculus Volume 1](https://openstax.org/details/books/calculus-volume-1)
+- MIT OpenCourseWare, *18.01SC Single Variable Calculus*. Curso abierto con apuntes, ejercicios y soluciones: [MIT OpenCourseWare 18.01SC](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/)
+- MIT OpenCourseWare, *18.01 Calculus I*. Material universitario de cálculo de una variable: [MIT OpenCourseWare 18.01 Calculus I](https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/)
 
 Los recursos anteriores son bibliografía complementaria sugerida; no se presentan como bibliografía oficial de FIE/UNDEF. No copiar apuntes, figuras o ejercicios de terceros al repositorio sin comprobar permisos y condiciones de licencia.
 
