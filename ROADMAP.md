@@ -32,13 +32,13 @@
 
 - [x] Seleccionar una materia de primer año como piloto.
 - [x] Crear programa complementario provisional, claramente separado del programa oficial.
-- [x] Desarrollar apuntes iniciales para seis unidades propuestas.
-- [x] Crear ejercicios con soluciones explicadas.
+- [x] Desarrollar y ampliar apuntes para seis unidades propuestas, incorporando límites al infinito, asíntotas, teoremas, derivación implícita, Newton y valor medio.
+- [x] Crear 25 ejercicios con soluciones explicadas para las seis unidades.
 - [x] Implementar una práctica numérica en Python estándar, sin dependencias pagas ni hardware.
-- [ ] Ejecutar las pruebas de la práctica en GitHub Actions y verificar el resultado.
+- [x] Ejecutar la práctica y sus seis pruebas unitarias en GitHub Actions; CI #104 finalizó con seis jobs exitosos.
 - [ ] Revisar matemática y pedagogía por pares.
 - [ ] Obtener el programa analítico oficial y contrastar objetivos, unidades, carga horaria, correlatividades y bibliografía.
-- [ ] Ampliar el banco de ejercicios y las prácticas hasta cubrir el programa oficial confirmado.
+- [ ] Ampliar ejercicios autónomos y prácticas hasta cubrir el programa oficial cuando se obtenga.
 - [ ] Validar la ejecución de la práctica en Windows local.
 
 ## Pendiente — no se puede completar responsablemente sin fuentes o ejecución real
@@ -63,3 +63,4 @@ Una materia no se considera académicamente completa por existir una carpeta. De
 ## Criterio de cierre
 
 La estructura documental está publicada. El contenido académico solo podrá marcarse completo cuando se resuelvan los pendientes dependientes de fuentes oficiales, revisión humana y pruebas reales. No se declararán como ejecutados trabajos que no se hayan realizado.
+\nEvidencia CI del piloto: [run 104 — seis jobs exitosos](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464057189). La ejecución se realizó en runners Ubuntu; Windows local y revisión académica externa siguen pendientes.\n
