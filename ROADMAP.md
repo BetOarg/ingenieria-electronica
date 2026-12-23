@@ -34,8 +34,8 @@
 - [x] Crear programa complementario provisional, claramente separado del programa oficial.
 - [x] Desarrollar y ampliar apuntes para seis unidades propuestas, incorporando límites al infinito, asíntotas, teoremas, derivación implícita, Newton y valor medio.
 - [x] Crear 28 ejercicios con soluciones explicadas para las seis unidades.
-- [x] Implementar una práctica numérica en Python estándar, sin dependencias pagas ni hardware.
-- [x] Ejecutar la práctica y sus seis pruebas unitarias en GitHub Actions; CI #104 finalizó con seis jobs exitosos.
+- [x] Implementar dos prácticas en Python estándar: derivadas/integración numérica y optimización/Newton, sin dependencias pagas ni hardware.
+- [x] Ejecutar las dos prácticas y sus once pruebas unitarias en GitHub Actions; CI #114 finalizó con seis jobs exitosos.
 - [ ] Revisar matemática y pedagogía por pares.
 - [ ] Obtener el programa analítico oficial y contrastar objetivos, unidades, carga horaria, correlatividades y bibliografía.
 - [ ] Ampliar ejercicios autónomos y prácticas hasta cubrir el programa oficial cuando se obtenga.
@@ -65,3 +65,5 @@ Una materia no se considera académicamente completa por existir una carpeta. De
 La estructura documental está publicada. El contenido académico solo podrá marcarse completo cuando se resuelvan los pendientes dependientes de fuentes oficiales, revisión humana y pruebas reales. No se declararán como ejecutados trabajos que no se hayan realizado.
 
 Evidencia CI del piloto: [run 104 — seis jobs exitosos](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464057189). La ejecución se realizó en runners Ubuntu; Windows local y revisión académica externa siguen pendientes.
+
+Evidencia CI #114: [seis jobs exitosos, incluidas las dos prácticas de Análisis Matemático I](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464828098).
