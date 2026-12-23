@@ -63,4 +63,5 @@ Una materia no se considera académicamente completa por existir una carpeta. De
 ## Criterio de cierre
 
 La estructura documental está publicada. El contenido académico solo podrá marcarse completo cuando se resuelvan los pendientes dependientes de fuentes oficiales, revisión humana y pruebas reales. No se declararán como ejecutados trabajos que no se hayan realizado.
-\nEvidencia CI del piloto: [run 104 — seis jobs exitosos](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464057189). La ejecución se realizó en runners Ubuntu; Windows local y revisión académica externa siguen pendientes.\n
+
+Evidencia CI del piloto: [run 104 — seis jobs exitosos](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464057189). La ejecución se realizó en runners Ubuntu; Windows local y revisión académica externa siguen pendientes.
