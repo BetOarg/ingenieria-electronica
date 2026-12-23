@@ -182,3 +182,34 @@ Calcular \(\int_{-1}^{1}x\,dx\) y explicar por qué el área geométrica entre l
 
 **Solución.** La integral con signo es \([x^2/2]_{-1}^{1}=0\), porque las contribuciones positiva y negativa se cancelan. El área geométrica suma ambas magnitudes: \(1/2+1/2=1\).
 
+
+
+## K. Funciones, continuidad y análisis de curvas
+
+### K1. Función inversa
+
+Hallar la inversa de \(f(x)=2x-1\) y comprobar la composición.
+
+**Solución.** De \(y=2x-1\) se despeja \(x=(y+1)/2\), por lo que \(f^{-1}(x)=(x+1)/2\). Se verifica que \(f(f^{-1}(x))=x\) y \(f^{-1}(f(x))=x\).
+
+### K2. Teorema del valor intermedio
+
+Mostrar que \(f(x)=x^3-x-1\) tiene al menos una raíz entre 1 y 2.
+
+**Solución.** Es un polinomio, luego es continuo. Además, \(f(1)=-1\) y \(f(2)=5\). Como hay cambio de signo, el teorema del valor intermedio garantiza al menos una raíz en \((1,2)\).
+
+### K3. Análisis de una curva
+
+Para \(f(x)=x^3-3x\), hallar puntos críticos, intervalos de crecimiento y decrecimiento, extremos locales y punto de inflexión.
+
+**Solución.** \(f'(x)=3x^2-3=3(x-1)(x+1)\). La función crece en \(( -\infty,-1)\) y \((1,+\infty)\), y decrece en \((-1,1)\). Tiene máximo local en \((-1,2)\) y mínimo local en \((1,-2)\). Como \(f''(x)=6x\) cambia de signo en cero, hay inflexión en \((0,0)\).
+
+## Autoevaluación breve
+
+1. ¿Qué diferencia hay entre una integral definida y una indefinida?
+2. ¿Por qué \(f'(a)=0\) no garantiza por sí solo un extremo?
+3. ¿Qué hipótesis requiere el teorema del valor intermedio?
+4. ¿Qué información aporta el signo de la segunda derivada?
+5. ¿Por qué una aproximación numérica debe acompañarse de un error o residuo?
+
+**Respuestas orientativas:** 1) La indefinida representa una familia de primitivas; la definida es un valor de acumulación en un intervalo. 2) Puede haber un punto estacionario sin extremo, como \(f(x)=x^3\) en cero. 3) Continuidad en un intervalo cerrado. 4) La concavidad, en los intervalos donde existe. 5) Para cuantificar la discrepancia respecto de una referencia o verificar la calidad de la aproximación.
