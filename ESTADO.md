@@ -54,4 +54,4 @@ La práctica de Análisis Matemático I también se ejecutó en ese workflow: su
 
 ## Materia piloto en desarrollo
 
-El PR #2 desarrolla Análisis Matemático I como primer modelo integral: programa complementario provisional, apuntes ampliados, 25 ejercicios resueltos y práctica Python estándar. El programa oficial analítico no está disponible; por eso el contenido sigue identificado como no oficial. El PR permanece abierto y no se ha fusionado. [PR #2](https://github.com/BetOarg/ingenieria-electronica/pull/2).
+El PR #2 desarrolla Análisis Matemático I como primer modelo integral: programa complementario provisional, apuntes ampliados, 28 ejercicios resueltos y práctica Python estándar. El programa oficial analítico no está disponible; por eso el contenido sigue identificado como no oficial. El PR permanece abierto y no se ha fusionado. [PR #2](https://github.com/BetOarg/ingenieria-electronica/pull/2).
