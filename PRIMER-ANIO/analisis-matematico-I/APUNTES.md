@@ -202,6 +202,69 @@ Un programa puede aproximar derivadas mediante diferencias finitas e integrales 
 E_{abs}=|valor_{aproximado}-valor_{referencia}|.
 \]
 
+### 2.5 Límites infinitos y al infinito
+
+Un límite infinito describe un crecimiento sin cota cerca de un punto. Por ejemplo, \(\lim_{x\to0^+}1/x=+\infty\). El límite al infinito estudia el comportamiento cuando la variable crece en magnitud. Para cocientes de polinomios se comparan grados y coeficientes dominantes, siempre que el análisis algebraico sea válido.
+
+### 2.6 Asíntotas
+
+- Vertical: la recta \(x=a\) es asíntota vertical si al menos uno de los límites laterales de la función tiende a infinito.
+- Horizontal: \(y=L\) es asíntota horizontal si \(\lim_{x\to+\infty}f(x)=L\) o \(\lim_{x\to-\infty}f(x)=L\).
+- Oblicua: puede aparecer cuando existe un comportamiento lineal \(mx+b\) al infinito; se estudia mediante los límites de \(f(x)/x\) y \(f(x)-mx\).
+
+Una función puede tener asíntotas distintas en cada extremo y también puede cruzar una asíntota horizontal u oblicua.
+
+### 2.7 Teorema del valor intermedio
+
+Si una función es continua en \([a,b]\), toma todos los valores comprendidos entre \(f(a)\) y \(f(b)\). En particular, si \(f(a)\) y \(f(b)\) tienen signos opuestos, existe al menos una raíz en \((a,b)\). El teorema garantiza existencia, no unicidad ni un método exacto para encontrar la raíz.
+
+### 3.4 Derivadas trigonométricas, exponenciales y logarítmicas
+
+Para funciones derivables y argumentos expresados en radianes:
+
+\[
+(\sin x)'=\cos x,\quad (\cos x)'=-\sin x,
+\quad (\tan x)'=\sec^2 x.
+\]
+
+Además, \((e^x)'=e^x\) y \((\ln x)'=1/x\) para \(x>0\). Si el argumento es una función \(u(x)\), se aplica la regla de la cadena; por ejemplo, \((e^{u(x)})'=e^{u(x)}u'(x)\).
+
+### 3.5 Derivación implícita
+
+Cuando una relación entre \(x\) e \(y\) no está despejada como \(y=f(x)\), se deriva respecto de \(x\), tratando \(y\) como función de \(x\). Por ejemplo, de \(x^2+y^2=25\) se obtiene \(2x+2y y'=0\), por lo que \(y'=-x/y\) cuando \(y\ne0\).
+
+### 3.6 Derivadas de orden superior
+
+La segunda derivada es la derivada de \(f'\), y se denota \(f''\). Puede describir concavidad o aceleración cuando la variable independiente es el tiempo. Se pueden definir derivadas sucesivas mientras existan. La notación debe distinguir la derivada respecto de la variable elegida.
+
+### 4.5 Teorema de Rolle
+
+Si \(f\) es continua en \([a,b]\), derivable en \((a,b)\) y \(f(a)=f(b)\), existe al menos un \(c\in(a,b)\) tal que \(f'(c)=0\). Es un caso particular del teorema del valor medio. No afirma que haya un único punto con derivada nula.
+
+### 4.6 Razones relacionadas
+
+Cuando dos o más magnitudes dependen del tiempo, se deriva la relación que las vincula respecto del tiempo. Por ejemplo, si \(A=\pi r^2\), entonces \(dA/dt=2\pi r\,dr/dt\). Se sustituyen los valores instantáneos después de derivar y se conservan las unidades.
+
+### 4.7 Método de Newton
+
+Para aproximar una raíz de \(f(x)=0\), se puede iterar
+
+\[
+x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}.
+\]
+
+La iteración requiere una derivada no nula en los puntos utilizados. La elección inicial importa: el método puede divergir o converger a otra raíz. El resultado debe verificarse evaluando el residuo \(|f(x_n)|\), no solo observando que dos iteraciones sean cercanas.
+
+### 6.4 Valor medio de una función
+
+Si \(f\) es integrable en \([a,b]\), su valor medio es
+
+\[
+f_{medio}=\frac{1}{b-a}\int_a^b f(x)\,dx,\qquad a<b.
+\]
+
+Representa el nivel constante que produciría la misma acumulación en el intervalo. Si \(f\) es continua, el teorema del valor medio para integrales garantiza que existe un punto donde la función toma ese valor.
+
 ## Errores frecuentes
 
 - Cancelar términos de una suma como si fueran factores.
