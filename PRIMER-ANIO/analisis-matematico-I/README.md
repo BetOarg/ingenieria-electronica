@@ -22,7 +22,7 @@
 |---|---|---|
 | Programa | Provisional | Pendiente de contraste con programa analítico oficial. |
 | Apuntes | Primera versión ampliada | Seis unidades; incorporados asíntotas, teoremas, derivación implícita, Newton y valor medio. Requiere revisión académica. |
-| Ejercicios | Colección inicial ampliada | 25 ejercicios resueltos de las seis unidades; requiere revisión y más práctica autónoma. |
+| Ejercicios | Colección inicial ampliada | 28 ejercicios resueltos de las seis unidades; requiere revisión y más práctica autónoma. |
 | Práctica | CI verificado | Código y seis pruebas automáticas ejecutadas correctamente en GitHub Actions; Windows local pendiente. |
 | Bibliografía | Complementaria | No se conoce la bibliografía oficial de la cátedra. |
 | Evaluación | Propuesta | No representa el régimen oficial de aprobación. |
