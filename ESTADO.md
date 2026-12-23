@@ -26,7 +26,7 @@ Las 61 fichas son estructuras de trabajo. No equivalen a 61 materias desarrollad
 
 ## Validación automática
 
-El workflow de validación más reciente del piloto es el run 104, ID `51464057189`, asociado al PR #2 y con conclusión `success`. Sus seis jobs finalizaron correctamente:
+El workflow de validación más reciente comprobado es el run 114, ID `51464828098`, asociado al PR #2 y con conclusión `success`. Sus seis jobs finalizaron correctamente:
 
 1. Markdown lint and links.
 2. Curriculum structure.
@@ -37,7 +37,7 @@ El workflow de validación más reciente del piloto es el run 104, ID `514640571
 
 Las pruebas de laboratorio se ejecutaron en runners Ubuntu de GitHub. El alcance de cada job está detallado en [LABORATORIOS/README.md](LABORATORIOS/README.md): en particular, el job de señales valida el algoritmo Python, no GNU Radio Companion; el job digital valida Verilator, no la interfaz gráfica de Logisim Evolution.
 
-La práctica de Análisis Matemático I también se ejecutó en ese workflow: su script finalizó correctamente y sus seis pruebas unitarias terminaron con `OK`. Los resultados numéricos de referencia están registrados en su [guía de práctica](PRIMER-ANIO/analisis-matematico-I/practicas/01-derivadas-integrales-numericas/README.md). La validación local en Windows y la reproducción de los componentes gráficos pendientes todavía no están acreditadas. Consultar [Actions](https://github.com/BetOarg/ingenieria-electronica/actions) para ejecuciones posteriores a este registro.
+Las dos prácticas de Análisis Matemático I se ejecutaron en ese workflow; sus once pruebas unitarias terminaron correctamente. Los resultados y procedimientos están registrados en las guías de [Práctica 01](PRIMER-ANIO/analisis-matematico-I/practicas/01-derivadas-integrales-numericas/README.md) y [Práctica 02](PRIMER-ANIO/analisis-matematico-I/practicas/02-optimizacion-y-newton/README.md). La validación local en Windows y la reproducción de los componentes gráficos pendientes todavía no están acreditadas. Consultar [Actions](https://github.com/BetOarg/ingenieria-electronica/actions) para ejecuciones posteriores a este registro.
 
 ## Restricciones
 
