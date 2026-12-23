@@ -33,7 +33,7 @@
 - [x] Seleccionar una materia de primer año como piloto.
 - [x] Crear programa complementario provisional, claramente separado del programa oficial.
 - [x] Desarrollar y ampliar apuntes para seis unidades propuestas, incorporando límites al infinito, asíntotas, teoremas, derivación implícita, Newton y valor medio.
-- [x] Crear 25 ejercicios con soluciones explicadas para las seis unidades.
+- [x] Crear 28 ejercicios con soluciones explicadas para las seis unidades.
 - [x] Implementar una práctica numérica en Python estándar, sin dependencias pagas ni hardware.
 - [x] Ejecutar la práctica y sus seis pruebas unitarias en GitHub Actions; CI #104 finalizó con seis jobs exitosos.
 - [ ] Revisar matemática y pedagogía por pares.
