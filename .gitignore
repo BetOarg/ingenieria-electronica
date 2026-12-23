@@ -10,12 +10,17 @@ venv/
 build/
 dist/
 out/
+obj_dir/
 *.o
 *.obj
 *.elf
 *.hex
 *.bin
 *.map
+
+# Generated laboratory outputs
+ngspice-run.log
+signal-results.csv
 
 # EDA temporary files
 *.kicad_prl

@@ -1,6 +1,6 @@
 # Estado del repositorio
 
-**Fecha de revisión:** 12 de diciembre de 2026.
+**Fecha de revisión:** 23 de diciembre de 2026.
 
 ## Estado estructural
 
@@ -11,7 +11,7 @@
 - Catálogo de herramientas, repositorios y fuentes institucionales.
 - Plantillas de asignatura, práctica de laboratorio y proyecto.
 - Políticas de contribución, seguridad, derechos de autor y licencias.
-- Workflow de GitHub Actions con comprobación de formato Markdown, enlaces internos y estructura documental.
+- Workflow de GitHub Actions con seis jobs: lint de Markdown y enlaces internos, estructura curricular y verificaciones automatizadas de los cuatro laboratorios.
 
 ## Qué significa una ficha inicial
 
@@ -22,11 +22,22 @@ Las 61 fichas son estructuras de trabajo. No equivalen a 61 materias desarrollad
 - Correlatividades y carga horaria oficiales.
 - Bibliografía obligatoria y complementaria validada.
 - Ejercicios, simulaciones y prácticas originales.
-- Ejecución real, evidencia y revisión por pares.
+- Ejecución local, evidencia y revisión por pares.
 
 ## Validación automática
 
-La ejecución de GitHub Actions **Documentation quality**, run 24, terminó con conclusión `success`: los jobs de formato/enlaces internos y estructura curricular finalizaron correctamente. Los cambios posteriores de metadatos del roadmap y citación deben considerarse cambios documentales; consultar la pestaña Actions para el estado de la última ejecución disponible.
+El último workflow comprobado para el commit de referencia `ee0c80d5d1e6e07f62ce695f3ddc86bfb32bfeaf` fue el run 99, ID `48988556589`, con conclusión `success`. Sus seis jobs finalizaron correctamente:
+
+1. Markdown lint and links.
+2. Curriculum structure.
+3. Python laboratory tests.
+4. ngspice RLC simulation.
+5. Verilator full adder verification.
+6. Synthetic signal processing tests.
+
+Las pruebas de laboratorio se ejecutaron en runners Ubuntu de GitHub. El alcance de cada job está detallado en [LABORATORIOS/README.md](LABORATORIOS/README.md): en particular, el job de señales valida el algoritmo Python, no GNU Radio Companion; el job digital valida Verilator, no la interfaz gráfica de Logisim Evolution.
+
+La validación local en Windows y la reproducción de los componentes gráficos pendientes todavía no están acreditadas. Consultar la pestaña [Actions](https://github.com/BetOarg/ingenieria-electronica/actions) para ejecuciones posteriores a este registro.
 
 ## Restricciones
 

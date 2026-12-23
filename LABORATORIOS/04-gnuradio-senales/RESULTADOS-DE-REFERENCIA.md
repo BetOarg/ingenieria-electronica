@@ -2,9 +2,9 @@
 
 Se genera una señal de 0.1 s a 48 kHz:
 
-[
+$$
 x(t)=0.5\sin(2\pi\,1000t)+0.5\sin(2\pi\,8000t)
-]
+$$
 
 Se aplica un filtro Butterworth pasabajos de orden 6 con frecuencia de corte de 3 kHz.
 
