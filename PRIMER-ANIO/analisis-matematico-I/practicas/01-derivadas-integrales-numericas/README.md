@@ -63,4 +63,5 @@ La práctica es puramente computacional y no interactúa con hardware ni sistema
 
 - Código y pruebas incluidos.
 - Ejecución local del usuario: pendiente.
-- CI del repositorio: pendiente hasta integrar esta práctica al workflow y observar un run exitoso.
+- CI del repositorio: verificado en run 104; seis jobs del workflow finalizaron correctamente.
+\n## Resultados de referencia observados en CI\n\nLa ejecución automatizada produjo estos valores para la integral de \(x^2\) entre 0 y 2:\n\n| Subintervalos | Aproximación | Error absoluto |\n|---:|---:|---:|\n| 4 | 2.7500000000 | 8.333e-2 |\n| 20 | 2.6700000000 | 3.333e-3 |\n| 100 | 2.6668000000 | 1.333e-4 |\n\nLas seis pruebas unitarias de la práctica terminaron con resultado `OK`. La evidencia corresponde al runner Ubuntu de GitHub, no a una ejecución local en Windows. [Workflow 104](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464057189).\n
