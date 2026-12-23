@@ -2,29 +2,29 @@
 
 Modelo serie RLC:
 
-- (R=10\,\Omega)
-- (L=10\,mH=0.01\,H)
-- (C=100\,\mu F=0.0001\,F)
+- $R=10\,\Omega$
+- $L=10\,mH=0.01\,H$
+- $C=100\,\mu F=0.0001\,F$
 
 Parámetros teóricos:
 
-[
+$$
 \omega_0=\frac{1}{\sqrt{LC}}=1000\;rad/s
-]
+$$
 
-[
+$$
 \alpha=\frac{R}{2L}=500\;s^{-1}
-]
+$$
 
-[
+$$
 \zeta=\frac{\alpha}{\omega_0}=0.5
-]
+$$
 
-Como (0<\zeta<1), la respuesta es subamortiguada. La frecuencia amortiguada es:
+Como $0<\zeta<1$, la respuesta es subamortiguada. La frecuencia amortiguada es:
 
-[
+$$
 \omega_d=\sqrt{\omega_0^2-\alpha^2}\approx866.03\;rad/s
-]
+$$
 
 La salida sobre el capacitor debe tender a 1 V, con sobreimpulso transitorio. Los límites automatizados son deliberadamente amplios para tolerar diferencias menores de implementación y paso temporal:
 
