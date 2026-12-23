@@ -106,3 +106,79 @@ Una solución completa debe:
 3. Justificar la regla o teorema aplicado.
 4. Incluir unidades cuando corresponda.
 5. Diferenciar valor exacto y aproximación numérica.
+
+
+## G. Límites al infinito y asíntotas
+
+### G1. Límite al infinito
+
+Calcular \(\lim_{x\to+\infty}\frac{3x^2-x+1}{x^2+4}\).
+
+**Solución.** Dividiendo numerador y denominador por \(x^2\), el cociente tiende a \(3/1=3\).
+
+### G2. Asíntotas
+
+Determinar las asíntotas de \(f(x)=\frac{2x+1}{x-3}\).
+
+**Solución.** El denominador se anula en \(x=3\) y el numerador no, por lo que hay asíntota vertical \(x=3\). Reescribiendo \(f(x)=2+\frac{7}{x-3}\), el límite al infinito es 2: asíntota horizontal \(y=2\).
+
+## H. Derivadas adicionales
+
+### H1. Exponencial, logaritmo y trigonometría
+
+Derivar \(f(x)=e^{2x}+\ln x+\sin x\), indicando el dominio.
+
+**Solución.** El dominio es \(x>0\). Aplicando linealidad y cadena: \(f'(x)=2e^{2x}+1/x+\cos x\).
+
+### H2. Derivación implícita
+
+Para la circunferencia \(x^2+y^2=25\), hallar \(dy/dx\) y evaluarla en \((3,4)\).
+
+**Solución.** Derivando: \(2x+2y y'=0\). Entonces \(y'=-x/y\), y en \((3,4)\) vale \(-3/4\).
+
+### H3. Derivada segunda
+
+Calcular \(f''(x)\) para \(f(x)=x^3-3x^2+2x\).
+
+**Solución.** \(f'(x)=3x^2-6x+2\) y \(f''(x)=6x-6\).
+
+## I. Teoremas y aplicaciones
+
+### I1. Teorema de Rolle
+
+Verificar las hipótesis de Rolle para \(f(x)=x^2-4x+3\) en \([1,3]\) y hallar un valor de \(c\).
+
+**Solución.** Es un polinomio, por lo que es continuo y derivable; además \(f(1)=f(3)=0\). Como \(f'(x)=2x-4\), se obtiene \(c=2\), que pertenece a \((1,3)\).
+
+### I2. Método de Newton
+
+Usar dos iteraciones de Newton para aproximar \(\sqrt{2}\), con \(f(x)=x^2-2\) y \(x_0=1.5\).
+
+**Solución.** La iteración es \(x_{n+1}=(x_n+2/x_n)/2\). Así, \(x_1=1.4166667\) y \(x_2\approx1.4142157\). La aproximación se debe contrastar sustituyendo en \(x^2-2\).
+
+### I3. Razones relacionadas
+
+El radio de un círculo crece a razón de \(0.2\,\text{m/s}\). ¿A qué ritmo aumenta el área cuando \(r=3\,\text{m}\)?
+
+**Solución.** Como \(A=\pi r^2\), derivando respecto del tiempo: \(dA/dt=2\pi r\,dr/dt\). Sustituyendo: \(dA/dt=2\pi(3)(0.2)=1.2\pi\,\text{m}^2/\text{s}\).
+
+## J. Aplicaciones de la integral
+
+### J1. Área entre curvas
+
+Calcular el área encerrada entre \(y=2x\) e \(y=x^2\) en el intervalo \([0,2]\).
+
+**Solución.** En ese intervalo \(2x\ge x^2\). El área es \(\int_0^2(2x-x^2)dx=[x^2-x^3/3]_0^2=4/3\).
+
+### J2. Valor medio
+
+Calcular el valor medio de \(f(x)=x^2\) en \([0,2]\).
+
+**Solución.** \(f_{medio}=\frac{1}{2}\int_0^2x^2dx=\frac12\cdot\frac83=\frac43\).
+
+### J3. Interpretación del signo
+
+Calcular \(\int_{-1}^{1}x\,dx\) y explicar por qué el área geométrica entre la curva y el eje horizontal no es cero.
+
+**Solución.** La integral con signo es \([x^2/2]_{-1}^{1}=0\), porque las contribuciones positiva y negativa se cancelan. El área geométrica suma ambas magnitudes: \(1/2+1/2=1\).
+
