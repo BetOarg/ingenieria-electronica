@@ -13,8 +13,9 @@
 1. [Programa complementario provisional](PROGRAMA-PROPUESTO.md): objetivos, unidades, alcance, estrategia y evaluación sugeridos. No oficial.
 2. [Apuntes de estudio](APUNTES.md): desarrollo teórico original con definiciones y ejemplos.
 3. [Ejercicios resueltos](EJERCICIOS.md): problemas graduados y soluciones explicadas.
-4. [Práctica 01 — Derivadas e integrales numéricas](practicas/01-derivadas-integrales-numericas/README.md): código Python, procedimiento y pruebas automáticas.
-5. [Bibliografía y recursos abiertos](PROGRAMA-PROPUESTO.md#8-bibliografía-y-recursos-abiertos): referencias complementarias gratuitas y públicas.
+4. [Práctica 01 — Derivadas e integrales numéricas](practicas/01-derivadas-integrales-numericas/README.md): diferencias centrales y regla del trapecio.
+5. [Práctica 02 — Optimización y método de Newton](practicas/02-optimizacion-y-newton/README.md): optimización con restricción y búsqueda iterativa de raíces.
+6. [Bibliografía y recursos abiertos](PROGRAMA-PROPUESTO.md#8-bibliografía-y-recursos-abiertos): referencias complementarias gratuitas y públicas.
 
 ## Estado por componente
 
@@ -29,14 +30,14 @@
 
 ## Herramientas
 
-La práctica utiliza únicamente Python estándar. No requiere hardware, servicios alojados, cuentas ni licencias pagas. SymPy, SciPy y GNU Octave quedan como herramientas opcionales para ampliaciones posteriores; no son requisitos de este piloto.
+Las dos prácticas utilizan únicamente Python estándar. No requiere hardware, servicios alojados, cuentas ni licencias pagas. SymPy, SciPy y GNU Octave quedan como herramientas opcionales para ampliaciones posteriores; no son requisitos de este piloto.
 
 ## Pendientes de validación
 
 - Obtener el programa analítico vigente y confirmar unidades, objetivos, carga horaria, correlatividades y bibliografía.
 - Revisar exactitud matemática y adecuación pedagógica de apuntes y soluciones.
 - Ejecutar ambas prácticas en Windows local y registrar versión de Python, comandos y resultados.
-- Ampliar ejercicios autónomos, autoevaluaciones y una segunda práctica.
+- Ampliar ejercicios autónomos y autoevaluaciones; agregar prácticas adicionales solo cuando aporten cobertura útil.
 - Solicitar revisión por un docente o profesional del área.
 
 ## Historial
