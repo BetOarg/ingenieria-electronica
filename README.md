@@ -16,6 +16,10 @@ Organiza recursos, herramientas, prácticas y proyectos vinculados al Plan de Es
 
 - [Cómo utilizar este repositorio](GUIA-DE-USO.md): recorrido inicial, estudio por asignatura, plantillas, herramientas y contribuciones.
 
+## Materia piloto desarrollada
+
+- [Análisis Matemático I](PRIMER-ANIO/analisis-matematico-I/README.md): primer desarrollo integral complementario, con programa provisional, apuntes, ejercicios resueltos y una práctica computacional. No es material oficial; está pendiente de contraste con el programa analítico de la cátedra.
+
 ## Índices académicos
 
 - [Mapa curricular y optativas](PLAN-OFICIAL/mapa-curricular.md)
