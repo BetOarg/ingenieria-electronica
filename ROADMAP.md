@@ -39,7 +39,7 @@
 - [ ] Revisar matemática y pedagogía por pares.
 - [ ] Obtener el programa analítico oficial y contrastar objetivos, unidades, carga horaria, correlatividades y bibliografía.
 - [ ] Ampliar ejercicios autónomos y prácticas hasta cubrir el programa oficial cuando se obtenga.
-- [ ] Validar la ejecución de la práctica en Windows local.
+- [ ] Validar la ejecución de ambas prácticas en Windows local.
 
 ## Pendiente — no se puede completar responsablemente sin fuentes o ejecución real
 
@@ -64,6 +64,6 @@ Una materia no se considera académicamente completa por existir una carpeta. De
 
 La estructura documental está publicada. El contenido académico solo podrá marcarse completo cuando se resuelvan los pendientes dependientes de fuentes oficiales, revisión humana y pruebas reales. No se declararán como ejecutados trabajos que no se hayan realizado.
 
-Evidencia CI del piloto: [run 104 — seis jobs exitosos](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464057189). La ejecución se realizó en runners Ubuntu; Windows local y revisión académica externa siguen pendientes.
+Evidencia CI del piloto: [run 114 — seis jobs exitosos](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464828098). Incluye las dos prácticas y sus once pruebas unitarias. La ejecución se realizó en runners Ubuntu; Windows local y revisión académica externa siguen pendientes.
 
 Evidencia CI #114: [seis jobs exitosos, incluidas las dos prácticas de Análisis Matemático I](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464828098).
