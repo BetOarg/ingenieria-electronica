@@ -26,7 +26,7 @@ Las 61 fichas son estructuras de trabajo. No equivalen a 61 materias desarrollad
 
 ## Validación automática
 
-El último workflow comprobado para el commit de referencia `ee0c80d5d1e6e07f62ce695f3ddc86bfb32bfeaf` fue el run 99, ID `48988556589`, con conclusión `success`. Sus seis jobs finalizaron correctamente:
+El workflow de validación más reciente del piloto es el run 104, ID `51464057189`, asociado al PR #2 y con conclusión `success`. Sus seis jobs finalizaron correctamente:
 
 1. Markdown lint and links.
 2. Curriculum structure.
@@ -37,7 +37,7 @@ El último workflow comprobado para el commit de referencia `ee0c80d5d1e6e07f62c
 
 Las pruebas de laboratorio se ejecutaron en runners Ubuntu de GitHub. El alcance de cada job está detallado en [LABORATORIOS/README.md](LABORATORIOS/README.md): en particular, el job de señales valida el algoritmo Python, no GNU Radio Companion; el job digital valida Verilator, no la interfaz gráfica de Logisim Evolution.
 
-La validación local en Windows y la reproducción de los componentes gráficos pendientes todavía no están acreditadas. Consultar la pestaña [Actions](https://github.com/BetOarg/ingenieria-electronica/actions) para ejecuciones posteriores a este registro.
+La práctica de Análisis Matemático I también se ejecutó en ese workflow: su script finalizó correctamente y sus seis pruebas unitarias terminaron con `OK`. Los resultados numéricos de referencia están registrados en su [guía de práctica](PRIMER-ANIO/analisis-matematico-I/practicas/01-derivadas-integrales-numericas/README.md). La validación local en Windows y la reproducción de los componentes gráficos pendientes todavía no están acreditadas. Consultar [Actions](https://github.com/BetOarg/ingenieria-electronica/actions) para ejecuciones posteriores a este registro.
 
 ## Restricciones
 
@@ -51,3 +51,7 @@ La validación local en Windows y la reproducción de los componentes gráficos 
 - [Plan oficial de Ingeniería Electrónica — RM 448/15](https://www.fie.undef.edu.ar/wp-content/uploads/2025/10/Plan-de-estudio-Electronica.pdf)
 - [Página de Ingeniería Electrónica FIE](https://www.fie.undef.edu.ar/ingenieria-electronica/)
 - [Campus Virtual FIE](https://campus.fie.undef.edu.ar/)
+
+## Materia piloto en desarrollo
+
+El PR #2 desarrolla Análisis Matemático I como primer modelo integral: programa complementario provisional, apuntes ampliados, 25 ejercicios resueltos y práctica Python estándar. El programa oficial analítico no está disponible; por eso el contenido sigue identificado como no oficial. El PR permanece abierto y no se ha fusionado. [PR #2](https://github.com/BetOarg/ingenieria-electronica/pull/2).
