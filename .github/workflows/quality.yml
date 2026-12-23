@@ -50,6 +50,9 @@ jobs:
           test -s PRIMER-ANIO/analisis-matematico-I/APUNTES.md
           test -s PRIMER-ANIO/analisis-matematico-I/EJERCICIOS.md
           test -s PRIMER-ANIO/analisis-matematico-I/practicas/01-derivadas-integrales-numericas/practica.py
+          test -s PRIMER-ANIO/analisis-matematico-I/practicas/02-optimizacion-y-newton/README.md
+          test -s PRIMER-ANIO/analisis-matematico-I/practicas/02-optimizacion-y-newton/practica.py
+          test -s PRIMER-ANIO/analisis-matematico-I/practicas/02-optimizacion-y-newton/test_practica.py
           echo "Required documentation files are present."
 
   python-laboratory:
@@ -79,6 +82,12 @@ jobs:
         run: python practica.py
       - name: Test Análisis Matemático I numerical practice
         working-directory: PRIMER-ANIO/analisis-matematico-I/practicas/01-derivadas-integrales-numericas
+        run: python -m unittest -v
+      - name: Run Análisis Matemático I optimization practice
+        working-directory: PRIMER-ANIO/analisis-matematico-I/practicas/02-optimizacion-y-newton
+        run: python practica.py
+      - name: Test Análisis Matemático I optimization practice
+        working-directory: PRIMER-ANIO/analisis-matematico-I/practicas/02-optimizacion-y-newton
         run: python -m unittest -v
 
   ngspice-laboratory:
