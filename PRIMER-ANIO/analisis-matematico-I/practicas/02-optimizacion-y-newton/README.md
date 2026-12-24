@@ -18,7 +18,7 @@
 ## Archivos y ejecución
 
 - `practica.py`: implementación y ejemplos ejecutables.
-- `test_practica.py`: cinco pruebas automáticas.
+- `test_practica.py`: once pruebas automáticas, incluidas validaciones de parámetros no finitos e inválidos.
 
 Desde esta carpeta:
 
@@ -63,6 +63,7 @@ Presentar las iteraciones, el residuo final, el desarrollo de la función objeti
 
 ## Estado de validación
 
-- Código y cinco pruebas automáticas incluidos.
+- Código y once pruebas automáticas incluidos.
+- Las cinco pruebas iniciales se ejecutaron en CI antes de las nuevas validaciones.
+- Ejecución CI de las seis pruebas añadidas: pendiente.
 - Ejecución local en Windows: pendiente.
-- Ejecución CI: pendiente de la próxima validación.
