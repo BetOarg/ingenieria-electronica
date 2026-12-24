@@ -6,6 +6,7 @@ Solo utiliza la biblioteca estándar de Python.
 from __future__ import annotations
 
 from collections.abc import Callable
+from math import isfinite
 
 
 def newton_method(
@@ -17,20 +18,29 @@ def newton_method(
     """Calcula iteraciones de Newton para aproximar una raíz."""
     if not isinstance(iterations, int) or isinstance(iterations, bool) or iterations <= 0:
         raise ValueError("iterations debe ser un entero positivo")
+    if not isfinite(initial):
+        raise ValueError("initial debe ser finito")
 
     current = initial
     for _ in range(iterations):
+        value = function(current)
         slope = derivative(current)
+        if not isfinite(value) or not isfinite(slope):
+            raise ValueError("la función y su derivada deben producir valores finitos")
         if slope == 0:
             raise ZeroDivisionError("la derivada se anula durante la iteración")
-        current -= function(current) / slope
+        current -= value / slope
+        if not isfinite(current):
+            raise ValueError("la iteración produjo un valor no finito")
     return current
 
 
 def rectangle_area(width: float, perimeter: float) -> float:
     """Área de un rectángulo de perímetro fijo y lado width."""
-    if perimeter <= 0:
-        raise ValueError("el perímetro debe ser positivo")
+    if not isfinite(perimeter) or perimeter <= 0:
+        raise ValueError("el perímetro debe ser positivo y finito")
+    if not isfinite(width):
+        raise ValueError("el lado debe ser finito")
     half_perimeter = perimeter / 2.0
     if not 0.0 < width < half_perimeter:
         raise ValueError("el lado debe estar entre 0 y la mitad del perímetro")
@@ -39,8 +49,8 @@ def rectangle_area(width: float, perimeter: float) -> float:
 
 def optimal_square_side(perimeter: float) -> float:
     """Halla el lado que maximiza el área con perímetro fijo."""
-    if perimeter <= 0:
-        raise ValueError("el perímetro debe ser positivo")
+    if not isfinite(perimeter) or perimeter <= 0:
+        raise ValueError("el perímetro debe ser positivo y finito")
     half_perimeter = perimeter / 2.0
     area_derivative = lambda width: half_perimeter - 2.0 * width
     area_second_derivative = lambda _width: -2.0
