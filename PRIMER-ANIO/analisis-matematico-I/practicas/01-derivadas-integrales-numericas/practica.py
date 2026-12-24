@@ -6,14 +6,17 @@ Solo utiliza la biblioteca estándar de Python.
 from __future__ import annotations
 
 from collections.abc import Callable
+from math import isfinite
 
 
 def central_difference(
     function: Callable[[float], float], x: float, step: float
 ) -> float:
     """Aproxima f'(x) con diferencias centrales."""
-    if step <= 0:
-        raise ValueError("step debe ser positivo")
+    if not isfinite(x):
+        raise ValueError("x debe ser finito")
+    if not isfinite(step) or step <= 0:
+        raise ValueError("step debe ser positivo y finito")
     return (function(x + step) - function(x - step)) / (2.0 * step)
 
 
@@ -21,8 +24,10 @@ def trapezoidal_rule(
     function: Callable[[float], float], start: float, end: float, intervals: int
 ) -> float:
     """Aproxima la integral definida con la regla compuesta del trapecio."""
-    if intervals <= 0:
+    if not isinstance(intervals, int) or isinstance(intervals, bool) or intervals <= 0:
         raise ValueError("intervals debe ser un entero positivo")
+    if not isfinite(start) or not isfinite(end):
+        raise ValueError("los extremos deben ser finitos")
     if start == end:
         return 0.0
 
