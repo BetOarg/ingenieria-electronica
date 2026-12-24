@@ -37,7 +37,7 @@ El workflow de validación más reciente comprobado es el run 114, ID `514648280
 
 Las pruebas de laboratorio se ejecutaron en runners Ubuntu de GitHub. El alcance de cada job está detallado en [LABORATORIOS/README.md](LABORATORIOS/README.md): en particular, el job de señales valida el algoritmo Python, no GNU Radio Companion; el job digital valida Verilator, no la interfaz gráfica de Logisim Evolution.
 
-Las dos prácticas de Análisis Matemático I se ejecutaron en ese workflow; sus once pruebas unitarias terminaron correctamente. Los resultados y procedimientos están registrados en las guías de [Práctica 01](PRIMER-ANIO/analisis-matematico-I/practicas/01-derivadas-integrales-numericas/README.md) y [Práctica 02](PRIMER-ANIO/analisis-matematico-I/practicas/02-optimizacion-y-newton/README.md). La validación local en Windows y la reproducción de los componentes gráficos pendientes todavía no están acreditadas. Consultar [Actions](https://github.com/BetOarg/ingenieria-electronica/actions) para ejecuciones posteriores a este registro.
+Las dos prácticas de Análisis Matemático I se ejecutaron en ese workflow; las once pruebas originales terminaron correctamente. Posteriormente se ampliaron a 22 pruebas (11 por práctica), pero esa ampliación aún no tiene una ejecución CI confirmada. Los resultados y procedimientos están registrados en las guías de [Práctica 01](PRIMER-ANIO/analisis-matematico-I/practicas/01-derivadas-integrales-numericas/README.md) y [Práctica 02](PRIMER-ANIO/analisis-matematico-I/practicas/02-optimizacion-y-newton/README.md). La validación local en Windows y la reproducción de los componentes gráficos pendientes todavía no están acreditadas. Consultar [Actions](https://github.com/BetOarg/ingenieria-electronica/actions) para ejecuciones posteriores a este registro.
 
 ## Restricciones
 
@@ -54,6 +54,6 @@ Las dos prácticas de Análisis Matemático I se ejecutaron en ese workflow; sus
 
 ## Materia piloto en desarrollo
 
-El PR #2 desarrolla Análisis Matemático I como primer modelo integral: programa complementario provisional, apuntes ampliados, 28 ejercicios resueltos y dos prácticas Python estándar (11 pruebas unitarias). El programa oficial analítico no está disponible; por eso el contenido sigue identificado como no oficial. El PR permanece abierto y no se ha fusionado. [PR #2](https://github.com/BetOarg/ingenieria-electronica/pull/2).
+El PR #2 desarrolla Análisis Matemático I como primer modelo integral: programa complementario provisional, apuntes ampliados, 28 ejercicios resueltos y dos prácticas Python estándar (22 pruebas unitarias actuales; 11 por práctica). El programa oficial analítico no está disponible; por eso el contenido sigue identificado como no oficial. El PR permanece abierto y no se ha fusionado. [PR #2](https://github.com/BetOarg/ingenieria-electronica/pull/2).
 
-La validación CI #114 terminó con seis jobs exitosos, incluyendo la ejecución de ambas prácticas y sus pruebas automatizadas. [Evidencia](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464828098).
+La validación CI #116 terminó con seis jobs exitosos sobre el commit anterior a la ampliación de validaciones. Las 11 pruebas originales pasaron; la nueva suite de 22 pruebas está pendiente de CI. [Evidencia CI #116](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51465059383).
