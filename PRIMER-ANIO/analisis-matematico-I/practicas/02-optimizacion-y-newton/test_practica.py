@@ -19,6 +19,22 @@ class OptimizationAndNewtonTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             newton_method(lambda x: x, lambda x: 1.0, 1.0, 0)
 
+    def test_newton_rejects_boolean_iterations(self):
+        with self.assertRaises(ValueError):
+            newton_method(lambda x: x, lambda x: 1.0, 1.0, True)
+
+    def test_newton_rejects_nonfinite_initial_value(self):
+        with self.assertRaises(ValueError):
+            newton_method(lambda x: x, lambda x: 1.0, float("nan"), 1)
+
+    def test_newton_rejects_nonfinite_function_value(self):
+        with self.assertRaises(ValueError):
+            newton_method(lambda _x: float("inf"), lambda _x: 1.0, 1.0, 1)
+
+    def test_newton_rejects_nonfinite_derivative(self):
+        with self.assertRaises(ValueError):
+            newton_method(lambda x: x, lambda _x: float("nan"), 1.0, 1)
+
     def test_newton_rejects_zero_derivative(self):
         with self.assertRaises(ZeroDivisionError):
             newton_method(lambda x: 1.0, lambda x: 0.0, 1.0, 1)
@@ -31,6 +47,14 @@ class OptimizationAndNewtonTests(unittest.TestCase):
     def test_rectangle_rejects_invalid_side(self):
         with self.assertRaises(ValueError):
             rectangle_area(0.0, 20.0)
+
+    def test_rectangle_rejects_nonfinite_perimeter(self):
+        with self.assertRaises(ValueError):
+            rectangle_area(2.0, float("inf"))
+
+    def test_rectangle_rejects_nonfinite_side(self):
+        with self.assertRaises(ValueError):
+            rectangle_area(float("nan"), 20.0)
 
 
 if __name__ == "__main__":
