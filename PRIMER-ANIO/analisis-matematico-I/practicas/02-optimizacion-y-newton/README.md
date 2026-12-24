@@ -64,6 +64,7 @@ Presentar las iteraciones, el residuo final, el desarrollo de la función objeti
 ## Estado de validación
 
 - Código y once pruebas automáticas incluidos.
-- Las cinco pruebas iniciales se ejecutaron en CI antes de las nuevas validaciones.
-- Ejecución CI de las seis pruebas añadidas: pendiente.
+- CI #119: las once pruebas de esta práctica finalizaron correctamente.
 - Ejecución local en Windows: pendiente.
+
+[Ejecución CI #119](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51493913236).
