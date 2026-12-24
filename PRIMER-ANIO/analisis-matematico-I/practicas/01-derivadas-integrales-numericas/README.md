@@ -18,7 +18,7 @@
 ## Archivos
 
 - `practica.py`: funciones numéricas y demostración ejecutable.
-- `test_practica.py`: pruebas automáticas.
+- `test_practica.py`: once pruebas automáticas.
 
 ## Procedimiento
 
@@ -61,9 +61,10 @@ La práctica es puramente computacional y no interactúa con hardware ni sistema
 
 ## Estado de validación
 
-- Código y pruebas incluidos.
+- Código y once pruebas incluidos.
+- CI #119: las once pruebas de esta práctica finalizaron correctamente.
 - Ejecución local del usuario: pendiente.
-- CI del repositorio: verificado en run 104; seis jobs del workflow finalizaron correctamente.
+- La evidencia de CI corresponde a un runner Ubuntu, no a una ejecución local en Windows.
 
 ## Resultados de referencia observados en CI
 
@@ -75,4 +76,4 @@ La ejecución automatizada produjo estos valores para la integral de \(x^2\) ent
 | 20 | 2.6700000000 | 3.333e-3 |
 | 100 | 2.6668000000 | 1.333e-4 |
 
-La versión inicial de seis pruebas unitarias terminó con resultado `OK` en el runner Ubuntu. Se añadieron cinco pruebas de validación de parámetros (11 en total); estas nuevas pruebas todavía requieren una ejecución CI sobre el HEAD actual. La evidencia anterior no equivale a una ejecución local en Windows. [Workflow 104](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464057189).
+[Ejecución CI #119](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51493913236).
