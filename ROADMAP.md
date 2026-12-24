@@ -26,7 +26,7 @@
 - [x] Laboratorio 04 ampliado con referencia DSP Python, CSV, pruebas automáticas y job de CI; el flowgraph de GNU Radio Companion sigue pendiente de reproducción.
 - [x] Referencia DSP ejecutada en CI: amplitud 1 kHz = 0.500000 y amplitud 8 kHz = 0.000836 ([evidencia](https://github.com/BetOarg/ingenieria-electronica/actions/runs/48988455465)).
 - [x] Workflow ampliado a seis jobs: lint/enlaces, estructura curricular y pruebas automatizadas de los cuatro laboratorios.
-- [x] Último CI post-merge comprobado: run 101, seis jobs exitosos en el commit de merge [73f1e09](https://github.com/BetOarg/ingenieria-electronica/commit/73f1e09e696135b95b772e2ec3ee9ab37e4f828b).
+- [x] Último CI post-merge comprobado de la base: run 101, seis jobs exitosos en el commit de merge [73f1e09](https://github.com/BetOarg/ingenieria-electronica/commit/73f1e09e696135b95b772e2ec3ee9ab37e4f828b).
 
 ## Materia piloto — Análisis Matemático I
 
@@ -34,11 +34,12 @@
 - [x] Crear programa complementario provisional, claramente separado del programa oficial.
 - [x] Desarrollar y ampliar apuntes para seis unidades propuestas, incorporando límites al infinito, asíntotas, teoremas, derivación implícita, Newton y valor medio.
 - [x] Crear 28 ejercicios con soluciones explicadas para las seis unidades.
+- [x] Crear 24 ejercicios autónomos nuevos, cuatro por unidad, con clave breve de autocorrección.
 - [x] Implementar dos prácticas en Python estándar: derivadas/integración numérica y optimización/Newton, sin dependencias pagas ni hardware.
-- [x] Ejecutar las dos prácticas y sus 22 pruebas unitarias (11 por práctica) en GitHub Actions; CI #116 verificó la versión anterior con once pruebas, la ampliación actual está pendiente.
+- [x] Ejecutar las dos prácticas y sus 22 pruebas unitarias (11 por práctica) en GitHub Actions; CI #119 finalizó con seis jobs exitosos.
+- [ ] Validar en CI el banco autónomo y la documentación actualizada; run #121 en curso al momento de esta revisión.
 - [ ] Revisar matemática y pedagogía por pares.
 - [ ] Obtener el programa analítico oficial y contrastar objetivos, unidades, carga horaria, correlatividades y bibliografía.
-- [ ] Ampliar ejercicios autónomos y prácticas hasta cubrir el programa oficial cuando se obtenga.
 - [ ] Validar la ejecución de ambas prácticas en Windows local.
 
 ## Pendiente — no se puede completar responsablemente sin fuentes o ejecución real
@@ -58,12 +59,10 @@
 
 ## Criterio de calidad por materia
 
-Una materia no se considera académicamente completa por existir una carpeta. Debe incluir programa analítico contrastado, bibliografía trazable, apuntes originales por unidad, ejercicios con soluciones, prácticas reproducibles, evaluación formativa y revisión técnica y pedagógica. Mientras no se disponga del programa oficial, el desarrollo se identifica como provisional y no se atribuye a la cátedra.
+Una materia no se considera académicamente completa por existir una carpeta. Debe incluir programa analítico contrastado, bibliografía trazable, apuntes originales por unidad, ejercicios con soluciones, práctica autónoma, prácticas reproducibles, evaluación formativa y revisión técnica y pedagógica. Mientras no se disponga del programa oficial, el desarrollo se identifica como provisional y no se atribuye a la cátedra.
 
 ## Criterio de cierre
 
 La estructura documental está publicada. El contenido académico solo podrá marcarse completo cuando se resuelvan los pendientes dependientes de fuentes oficiales, revisión humana y pruebas reales. No se declararán como ejecutados trabajos que no se hayan realizado.
 
-Evidencia CI del piloto: [run 116 — seis jobs exitosos](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51465059383). Verificó las dos prácticas y sus once pruebas originales. La suite actual se amplió a 22 pruebas (11 por práctica), pero aún no tiene CI confirmado. La ejecución previa se realizó en runners Ubuntu; Windows local y revisión académica externa siguen pendientes.
-
-Evidencia CI #116: [seis jobs exitosos, incluidas las dos prácticas de Análisis Matemático I](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51465059383).
+Evidencia CI #119: [seis jobs exitosos, incluidas las dos prácticas de Análisis Matemático I y sus 22 pruebas unitarias](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51493913236). La ejecución se realizó en runners Ubuntu; Windows local y revisión académica externa siguen pendientes. El banco autónomo se incorporó después y queda pendiente de validación en CI #121.
