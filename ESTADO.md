@@ -1,6 +1,6 @@
 # Estado del repositorio
 
-**Fecha de revisión:** 23 de diciembre de 2026.
+**Fecha de revisión:** 24 de diciembre de 2026.
 
 ## Estado estructural
 
@@ -26,7 +26,7 @@ Las 61 fichas son estructuras de trabajo. No equivalen a 61 materias desarrollad
 
 ## Validación automática
 
-El último workflow comprobado para el commit de referencia `ee0c80d5d1e6e07f62ce695f3ddc86bfb32bfeaf` fue el run 99, ID `48988556589`, con conclusión `success`. Sus seis jobs finalizaron correctamente:
+El último workflow completado y comprobado sobre el código de las prácticas es el run 119, ID `51493913236`, asociado al PR #2 y con conclusión `success`. Sus seis jobs finalizaron correctamente:
 
 1. Markdown lint and links.
 2. Curriculum structure.
@@ -35,9 +35,11 @@ El último workflow comprobado para el commit de referencia `ee0c80d5d1e6e07f62c
 5. Verilator full adder verification.
 6. Synthetic signal processing tests.
 
-Las pruebas de laboratorio se ejecutaron en runners Ubuntu de GitHub. El alcance de cada job está detallado en [LABORATORIOS/README.md](LABORATORIOS/README.md): en particular, el job de señales valida el algoritmo Python, no GNU Radio Companion; el job digital valida Verilator, no la interfaz gráfica de Logisim Evolution.
+El job Python ejecutó las dos prácticas de Análisis Matemático I y sus 22 pruebas unitarias (11 por práctica). Las pruebas ampliadas de validación de parámetros están, por tanto, verificadas en CI. [Evidencia CI #119](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51493913236).
 
-La validación local en Windows y la reproducción de los componentes gráficos pendientes todavía no están acreditadas. Consultar la pestaña [Actions](https://github.com/BetOarg/ingenieria-electronica/actions) para ejecuciones posteriores a este registro.
+El run 121 está validando la documentación y el banco de ejercicios autónomos incorporados posteriormente; su resultado queda pendiente hasta que finalice. Las pruebas se ejecutan en runners Ubuntu de GitHub, no en Windows local.
+
+El alcance de los otros jobs está detallado en [LABORATORIOS/README.md](LABORATORIOS/README.md): el job de señales valida el algoritmo Python, no GNU Radio Companion; el job digital valida Verilator, no la interfaz gráfica de Logisim Evolution.
 
 ## Restricciones
 
@@ -51,3 +53,9 @@ La validación local en Windows y la reproducción de los componentes gráficos 
 - [Plan oficial de Ingeniería Electrónica — RM 448/15](https://www.fie.undef.edu.ar/wp-content/uploads/2025/10/Plan-de-estudio-Electronica.pdf)
 - [Página de Ingeniería Electrónica FIE](https://www.fie.undef.edu.ar/ingenieria-electronica/)
 - [Campus Virtual FIE](https://campus.fie.undef.edu.ar/)
+
+## Materia piloto en desarrollo
+
+El PR #2 desarrolla Análisis Matemático I como primer modelo integral: programa complementario provisional, apuntes ampliados, 28 ejercicios resueltos, 24 ejercicios autónomos (cuatro por unidad) y dos prácticas Python estándar con 22 pruebas unitarias. El programa oficial analítico no está disponible; por eso el contenido sigue identificado como no oficial. El PR permanece abierto y no se ha fusionado. [PR #2](https://github.com/BetOarg/ingenieria-electronica/pull/2).
+
+Pendientes: CI del banco autónomo y documentación (run #121), ejecución local en Windows, revisión académica externa y cotejo con el programa oficial cuando esté disponible.

@@ -1,52 +1,50 @@
 # Análisis Matemático I
 
-- **Ubicación en el repositorio:** Primer año
-- **Área de referencia:** Matemática
-- **Referencia curricular:** [Plan oficial RM 448/15](../../PLAN-OFICIAL/mapa-curricular.md)
-- **Estado:** ficha inicial; programa analítico no incorporado ni verificado.
+- **Ubicación curricular comprobada:** Primer año.
+- **Área de referencia:** Matemática.
+- **Fuente curricular:** [Plan oficial RM 448/15](../../PLAN-OFICIAL/mapa-curricular.md).
+- **Estado del material:** piloto complementario en desarrollo.
+- **Programa analítico de FIE/UNDEF:** no disponible; no verificado.
 
-> Esta página es una ficha organizativa independiente. No es material oficial de la FIE y no afirma reproducir el programa, los objetivos, la bibliografía ni las evaluaciones de la cátedra.
+> Este repositorio es independiente de FIE/UNDEF. El plan oficial confirma el nombre y la ubicación de la materia, pero no se dispone de su programa analítico. Los contenidos desarrollados aquí son una propuesta académica complementaria y no deben atribuirse a la cátedra.
 
-## Propósito de esta carpeta
+## Recorrido de la materia piloto
 
-Servir como espacio para reunir material original de estudio, ejercicios, simulaciones, prácticas y referencias técnicas una vez que su pertinencia se contraste con el programa analítico vigente.
+1. [Programa complementario provisional](PROGRAMA-PROPUESTO.md): objetivos, unidades, alcance, estrategia y evaluación sugeridos. No oficial.
+2. [Apuntes de estudio](APUNTES.md): desarrollo teórico original con definiciones y ejemplos.
+3. [Ejercicios resueltos](EJERCICIOS.md): 28 problemas con soluciones explicadas.
+4. [Ejercicios autónomos](EJERCICIOS-AUTONOMOS.md): 24 problemas nuevos, cuatro por unidad, con clave breve de autocorrección.
+5. [Práctica 01 — Derivadas e integrales numéricas](practicas/01-derivadas-integrales-numericas/README.md): diferencias centrales y regla del trapecio.
+6. [Práctica 02 — Optimización y método de Newton](practicas/02-optimizacion-y-newton/README.md): optimización con restricción y búsqueda iterativa de raíces.
+7. [Bibliografía y recursos abiertos](PROGRAMA-PROPUESTO.md#8-bibliografía-y-recursos-abiertos): referencias complementarias gratuitas y públicas.
 
-## Objetivos de aprendizaje
+## Estado por componente
 
-**Pendiente de validación.** Incorporar aquí los objetivos exactos o una síntesis claramente identificada del programa analítico oficial, indicando documento, fecha y página. Hasta entonces no se atribuyen objetivos específicos a la asignatura.
+| Componente | Estado | Observación |
+|---|---|---|
+| Programa | Provisional | Pendiente de contraste con programa analítico oficial. |
+| Apuntes | Primera versión ampliada | Seis unidades; incorporados asíntotas, teoremas, derivación implícita, Newton y valor medio. Requiere revisión académica. |
+| Ejercicios resueltos | Primera colección | 28 problemas con desarrollo. |
+| Ejercicios autónomos | Primera colección | 24 problemas, cuatro por unidad, con clave breve. Requiere ampliación y revisión. |
+| Prácticas | CI verificado | Dos prácticas y 22 pruebas unitarias (11 por práctica); CI #119 ejecutó las 22 pruebas y los seis jobs finalizaron correctamente. Windows local pendiente. |
+| Bibliografía | Complementaria | No se conoce la bibliografía oficial de la cátedra. |
+| Evaluación | Propuesta | No representa el régimen oficial de aprobación. |
 
-## Contenidos y unidades
+## Herramientas
 
-**Pendiente de programa analítico.** No completar unidades temáticas por inferencia a partir del nombre de la materia. Agregar cada unidad con referencia a la fuente oficial.
+Las dos prácticas utilizan únicamente Python estándar. No requieren hardware, servicios alojados, cuentas ni licencias pagas. SymPy, SciPy y GNU Octave quedan como herramientas opcionales para ampliaciones posteriores; no son requisitos de este piloto.
 
-## Herramientas para explorar
+## Pendientes de validación
 
-Las siguientes opciones son propuestas para exploración autónoma, no herramientas oficiales ni requeridas por la cátedra:
+- Obtener el programa analítico vigente y confirmar unidades, objetivos, carga horaria, correlatividades y bibliografía.
+- Revisar exactitud matemática y adecuación pedagógica de apuntes y soluciones.
+- Ejecutar ambas prácticas en Windows local y registrar versión de Python, comandos y resultados.
+- Ampliar ejercicios autónomos y autoevaluaciones cuando la revisión de cobertura lo justifique.
+- Solicitar revisión por un docente o profesional del área.
 
-- SymPy
-- SciPy
-- GNU Octave
+## Historial
 
-Consultar [catálogo de herramientas](../../RECURSOS/repositorios-y-herramientas.md) y revisar requisitos, licencia y versión antes de instalar.
-
-## Actividades y prácticas
-
-**Pendiente de desarrollo y revisión.** Toda actividad que se agregue debe incluir objetivo, requisitos, materiales, procedimiento reproducible, resultados esperados, evidencia obtenida, limitaciones y seguridad. No marcar una práctica como reproducida sin evidencia real.
-
-## Bibliografía
-
-**Pendiente de validación.** Incorporar bibliografía recomendada u obligatoria únicamente con referencia verificable. Diferenciar libros, artículos, documentación de fabricantes y recursos abiertos.
-
-## Correlatividades y carga horaria
-
-No consignadas en esta ficha. Consultar el plan y la documentación académica vigente; no inferir correlatividades.
-
-## Historial de verificación
-
-- Ficha creada como estructura inicial del repositorio.
-- Nombre y ubicación curricular contrastados con el plan institucional enlazado.
-- Programa analítico, bibliografía y prácticas: pendientes.
-
-## Cómo contribuir
-
-Usar la [plantilla de asignatura](../../PLANTILLAS/ASIGNATURA.md) y las pautas de [contribución](../../CONTRIBUTING.md).
+- Nombre y ubicación curricular contrastados con el plan institucional RM 448/15.
+- Material complementario inicial creado el 23-12-2026.
+- Banco autónomo agregado el 24-12-2026.
+- No se afirma equivalencia con el programa ni con las evaluaciones oficiales.

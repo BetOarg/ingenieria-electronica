@@ -17,7 +17,7 @@
 - [x] Política obligatoria: herramientas gratuitas y de acceso público.
 - [x] Primera auditoría documental del catálogo, con dictámenes y condiciones.
 - [x] Plan de validación técnica reproducible publicado.
-- [x] Cuatro guías de laboratorio iniciales: Python científico, ngspice, lógica digital y procesamiento de señales.
+- [x] Cuatro guías de laboratorio iniciales: Python científico, ngspice, lógica digital y GNU Radio.
 - [x] Laboratorio 01 ampliado con scripts ejecutables, dependencias, resultados de referencia y pruebas automáticas.
 - [x] Laboratorio 02 ampliado con netlist RLC, verificador de mediciones y job de CI con ngspice en Ubuntu.
 - [x] Simulación RLC ejecutada y verificada en GitHub Actions (ngspice 45.2): 1.000084 V a 19 ms y pico de 1.163038 V; [evidencia del run](https://github.com/BetOarg/ingenieria-electronica/actions/runs/48987974540).
@@ -26,30 +26,43 @@
 - [x] Laboratorio 04 ampliado con referencia DSP Python, CSV, pruebas automáticas y job de CI; el flowgraph de GNU Radio Companion sigue pendiente de reproducción.
 - [x] Referencia DSP ejecutada en CI: amplitud 1 kHz = 0.500000 y amplitud 8 kHz = 0.000836 ([evidencia](https://github.com/BetOarg/ingenieria-electronica/actions/runs/48988455465)).
 - [x] Workflow ampliado a seis jobs: lint/enlaces, estructura curricular y pruebas automatizadas de los cuatro laboratorios.
-- [x] Último CI comprobado: run 99, seis de seis jobs exitosos ([evidencia](https://github.com/BetOarg/ingenieria-electronica/actions/runs/48988556589)). Las pruebas se ejecutaron en runners Ubuntu; no equivalen a validación local en Windows.
+- [x] Último CI post-merge comprobado de la base: run 101, seis jobs exitosos en el commit de merge [73f1e09](https://github.com/BetOarg/ingenieria-electronica/commit/73f1e09e696135b95b772e2ec3ee9ab37e4f828b).
+
+## Materia piloto — Análisis Matemático I
+
+- [x] Seleccionar una materia de primer año como piloto.
+- [x] Crear programa complementario provisional, claramente separado del programa oficial.
+- [x] Desarrollar y ampliar apuntes para seis unidades propuestas, incorporando límites al infinito, asíntotas, teoremas, derivación implícita, Newton y valor medio.
+- [x] Crear 28 ejercicios con soluciones explicadas para las seis unidades.
+- [x] Crear 24 ejercicios autónomos nuevos, cuatro por unidad, con clave breve de autocorrección.
+- [x] Implementar dos prácticas en Python estándar: derivadas/integración numérica y optimización/Newton, sin dependencias pagas ni hardware.
+- [x] Ejecutar las dos prácticas y sus 22 pruebas unitarias (11 por práctica) en GitHub Actions; CI #119 finalizó con seis jobs exitosos.
+- [ ] Validar en CI el banco autónomo y la documentación actualizada; run #121 en curso al momento de esta revisión.
+- [ ] Revisar matemática y pedagogía por pares.
+- [ ] Obtener el programa analítico oficial y contrastar objetivos, unidades, carga horaria, correlatividades y bibliografía.
+- [ ] Validar la ejecución de ambas prácticas en Windows local.
 
 ## Pendiente — no se puede completar responsablemente sin fuentes o ejecución real
 
 - [ ] Confirmar con Secretaría Académica la vigencia del plan y la oferta actual de optativas.
 - [ ] Obtener programas analíticos vigentes y autorizados de todas las materias.
 - [ ] Incorporar objetivos, unidades, carga horaria, correlatividades y bibliografía con referencias exactas.
-- [ ] Crear apuntes originales y ejercicios por unidad.
+- [ ] Crear apuntes originales y ejercicios por unidad para las materias restantes.
 - [ ] Ampliar las simulaciones con archivos fuente, instrucciones y resultados reproducibles.
 - [ ] Reproducir los laboratorios en Windows y/o en equipos locales adicionales, adjuntar logs, versiones y evidencia, y revisar los resultados.
 - [ ] Completar la reproducción visual de Logisim Evolution y GNU Radio Companion, con archivos nativos y capturas.
 - [ ] Ejecutar prácticas en software/hardware real y adjuntar evidencia cuando el objetivo lo requiera.
 - [ ] Revisión técnica y pedagógica por pares.
-- [x] Ejecutar y revisar el primer CI; corregir hallazgos reales (run 24: ambos jobs exitosos).
-- [x] CI posterior al plan técnico: run 48, ambos jobs exitosos (Markdown lint/enlaces y estructura curricular).
 - [ ] Revalidar precios, términos, licencias y dependencias antes de cada ciclo académico.
-- [ ] Ejecutar y documentar las pruebas definidas en [PLAN-DE-VALIDACION-TECNICA.md](PLAN-DE-VALIDACION-TECNICA.md) en Windows y equipos de referencia adicionales.
 - [ ] Sustituir o retirar cualquier recurso que no cumpla la política de gratuidad y acceso público.
 - [ ] Automatizar o realizar revisiones periódicas de enlaces, versiones, precios y licencias.
 
 ## Criterio de calidad por materia
 
-Una ficha no se considera académicamente completa por existir una carpeta. Debe incluir programa analítico contrastado, bibliografía trazable, materiales originales, actividades reproducibles y revisión técnica. Las fichas actuales son scaffolds organizativos y no cursos completos.
+Una materia no se considera académicamente completa por existir una carpeta. Debe incluir programa analítico contrastado, bibliografía trazable, apuntes originales por unidad, ejercicios con soluciones, práctica autónoma, prácticas reproducibles, evaluación formativa y revisión técnica y pedagógica. Mientras no se disponga del programa oficial, el desarrollo se identifica como provisional y no se atribuye a la cátedra.
 
 ## Criterio de cierre
 
 La estructura documental está publicada. El contenido académico solo podrá marcarse completo cuando se resuelvan los pendientes dependientes de fuentes oficiales, revisión humana y pruebas reales. No se declararán como ejecutados trabajos que no se hayan realizado.
+
+Evidencia CI #119: [seis jobs exitosos, incluidas las dos prácticas de Análisis Matemático I y sus 22 pruebas unitarias](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51493913236). La ejecución se realizó en runners Ubuntu; Windows local y revisión académica externa siguen pendientes. El banco autónomo se incorporó después y queda pendiente de validación en CI #121.
