@@ -75,4 +75,4 @@ La ejecución automatizada produjo estos valores para la integral de \(x^2\) ent
 | 20 | 2.6700000000 | 3.333e-3 |
 | 100 | 2.6668000000 | 1.333e-4 |
 
-Las seis pruebas unitarias de la práctica terminaron con resultado `OK`. La evidencia corresponde al runner Ubuntu de GitHub, no a una ejecución local en Windows. [Workflow 104](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464057189).
+La versión inicial de seis pruebas unitarias terminó con resultado `OK` en el runner Ubuntu. Se añadieron cinco pruebas de validación de parámetros (11 en total); estas nuevas pruebas todavía requieren una ejecución CI sobre el HEAD actual. La evidencia anterior no equivale a una ejecución local en Windows. [Workflow 104](https://github.com/BetOarg/ingenieria-electronica/actions/runs/51464057189).
